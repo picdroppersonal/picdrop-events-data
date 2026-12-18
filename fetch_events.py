@@ -37,7 +37,10 @@ import re
 import sys
 import time
 import urllib.request
-from datetime import datetime, timezone, date
+from datetime import datetime, timezone, timedelta, date
+
+WIB = timezone(timedelta(hours=7))
+DATE_FIELD_RE = re.compile(r"^(\d{4})/(\d{2})/(\d{2})$")
 
 BASE = "https://schedules.run"
 USER_AGENT = "PicdropEventsFetcher/1.0 (+https://github.com/; kontak lewat repo ini)"
@@ -104,6 +107,19 @@ def normalize(ev: dict) -> dict | None:
             return None
         dt = datetime.fromisoformat(started_at.replace("Z", "+00:00"))
 
+        # 2026-12-18 FIX: event lari biasanya start pagi buta WIB (05:00-07:00),
+        # kalau diambil tanggalnya dari jam UTC (started_at) itu bisa MUNDUR
+        # 1 hari (UTC = WIB - 7 jam, mis. 05:00 WIB tgl 20 = 22:00 UTC tgl 19).
+        # Situs sendiri sudah kasih field "date" ("yyyy/mm/dd") yang berupa
+        # tanggal LOKAL WIB -- pakai itu dulu; started_at (dikonversi ke WIB)
+        # cuma jadi fallback kalau field "date" tidak ada/formatnya berubah.
+        raw_date = ev.get("date") or ""
+        m_date = DATE_FIELD_RE.match(raw_date)
+        if m_date:
+            date_str = f"{m_date.group(1)}-{m_date.group(2)}-{m_date.group(3)}"
+        else:
+            date_str = dt.astimezone(WIB).date().isoformat()
+
         place = ev.get("place") or {}
         district = (place.get("district") or {})
         region = (district.get("region") or {})
@@ -116,7 +132,7 @@ def normalize(ev: dict) -> dict | None:
             "id": ev.get("id"),
             "slug": slug,
             "title": title,
-            "date": dt.date().isoformat(),
+            "date": date_str,
             "held_at": ev.get("held_at"),
             "is_past": bool(ev.get("is_past")),
             "venue": venue.get("name"),
