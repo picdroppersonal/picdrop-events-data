@@ -1,36 +1,9 @@
 {
   "source": "schedules.run",
   "source_url": "https://schedules.run",
-  "generated_at": "2026-12-18T12:51:50.277878+00:00",
+  "generated_at": "2026-12-18T13:01:00.449771+00:00",
   "count": 243,
   "events": [
-    {
-      "id": 2758,
-      "slug": "gede-pangrango-100-ultra-2026",
-      "title": "Gede Pangrango 100 Ultra",
-      "date": "2026-12-03",
-      "held_at": "Jumat, 04 Desember 2026—Minggu, 06 Desember 2026",
-      "is_past": true,
-      "venue": "Taman Nasional Gede Pangrango",
-      "city": "Kabupaten Cianjur",
-      "province": "Jawa Barat",
-      "categories": [
-        "7K",
-        "15K",
-        "25K",
-        "50K",
-        "100K",
-        "150K"
-      ],
-      "types": [
-        "Trail Run",
-        "Race",
-        "Ultra Run"
-      ],
-      "badge": "verified",
-      "registration_url": "https://fonesport.id/GP100",
-      "schedules_run_url": "https://schedules.run/event/gede-pangrango-100-ultra-2026"
-    },
     {
       "id": 4591,
       "slug": "run-music-night-culture-2026",
@@ -53,174 +26,31 @@
       "schedules_run_url": "https://schedules.run/event/run-music-night-culture-2026"
     },
     {
-      "id": 4643,
-      "slug": "tulungagung-fun-run-2026",
-      "title": "Tulungagung Fun Run",
-      "date": "2026-12-03",
-      "held_at": "Jumat, 04 Desember 2026 · 06:00",
-      "is_past": true,
-      "venue": "Taman Tugu Kartini",
-      "city": "Kabupaten Tulungagung",
-      "province": "Jawa Timur",
-      "categories": [
-        "5K"
-      ],
-      "types": [
-        "Fun Run",
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": null,
-      "schedules_run_url": "https://schedules.run/event/tulungagung-fun-run-2026"
-    },
-    {
-      "id": 4033,
-      "slug": "afterglow-run-fest-2026",
-      "title": "Afterglow Run & Fest",
+      "id": 2758,
+      "slug": "gede-pangrango-100-ultra-2026",
+      "title": "Gede Pangrango 100 Ultra",
       "date": "2026-12-04",
-      "held_at": "Sabtu, 05 Desember 2026",
+      "held_at": "Jumat, 04 Desember 2026—Minggu, 06 Desember 2026",
       "is_past": true,
-      "venue": "Kawasan Rasuna Epicentrum",
-      "city": "Kota Jakarta Selatan",
-      "province": "DKI Jakarta",
+      "venue": "Taman Nasional Gede Pangrango",
+      "city": "Kabupaten Cianjur",
+      "province": "Jawa Barat",
       "categories": [
-        "5K"
+        "7K",
+        "15K",
+        "25K",
+        "50K",
+        "100K",
+        "150K"
       ],
       "types": [
-        "Fun Run",
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://www.goersapp.com/events/afterglow-run-and-fest--afterglowrun",
-      "schedules_run_url": "https://schedules.run/event/afterglow-run-fest-2026"
-    },
-    {
-      "id": 4541,
-      "slug": "jelajah-rempah-2026",
-      "title": "Jelajah Rempah",
-      "date": "2026-12-04",
-      "held_at": "Sabtu, 05 Desember 2026",
-      "is_past": true,
-      "venue": "Gong Perdamaian",
-      "city": "Kota Ambon",
-      "province": "Maluku",
-      "categories": [
-        "5K"
-      ],
-      "types": [
-        "Fun Run",
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://bit.ly/JelajahRempah2026",
-      "schedules_run_url": "https://schedules.run/event/jelajah-rempah-2026"
-    },
-    {
-      "id": 4576,
-      "slug": "marina-fun-run-2026",
-      "title": "Marina Fun Run",
-      "date": "2026-12-04",
-      "held_at": "Sabtu, 05 Desember 2026",
-      "is_past": true,
-      "venue": "Pantai Marina",
-      "city": "Kota Semarang",
-      "province": "Jawa Tengah",
-      "categories": [
-        "5K"
-      ],
-      "types": [
-        "Fun Run",
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://www.mawarmotion.my.id",
-      "schedules_run_url": "https://schedules.run/event/marina-fun-run-2026"
-    },
-    {
-      "id": 3710,
-      "slug": "matias-fun-run-2026",
-      "title": "Matias Fun Run",
-      "date": "2026-12-04",
-      "held_at": "Sabtu, 05 Desember 2026",
-      "is_past": true,
-      "venue": "Gereja Katolik Santo Matias Rasul",
-      "city": "Kota Jakarta Barat",
-      "province": "DKI Jakarta",
-      "categories": [
-        "2.5K",
-        "4.5K"
-      ],
-      "types": [
-        "Fun Run",
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://linktr.ee/matiasfunrun2026",
-      "schedules_run_url": "https://schedules.run/event/matias-fun-run-2026"
-    },
-    {
-      "id": 2904,
-      "slug": "nusantarun-chapter-14-denpasar-karangasem-2026",
-      "title": "NusantaRun Chapter 14: Denpasar - Karangasem",
-      "date": "2026-12-04",
-      "held_at": "Sabtu, 05 Desember 2026—Minggu, 06 Desember 2026",
-      "is_past": true,
-      "venue": "TBA",
-      "city": "Kota Denpasar",
-      "province": "Bali",
-      "categories": [
-        "65K",
-        "95K"
-      ],
-      "types": [
-        "Road Run",
+        "Trail Run",
         "Race",
         "Ultra Run"
       ],
-      "badge": "unverified",
-      "registration_url": "https://www.nusantarun.com",
-      "schedules_run_url": "https://schedules.run/event/nusantarun-chapter-14-denpasar-karangasem-2026"
-    },
-    {
-      "id": 4597,
-      "slug": "runman-running-with-management-2026",
-      "title": "RUNMAN: Running with Management",
-      "date": "2026-12-04",
-      "held_at": "Sabtu, 05 Desember 2026 · 05:30",
-      "is_past": true,
-      "venue": "Lapangan Fakultas Ekonomi & Bisnis Universitas Kuningan",
-      "city": "Kabupaten Kuningan",
-      "province": "Jawa Barat",
-      "categories": [
-        "6K"
-      ],
-      "types": [
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://forms.gle/PXapfbyecn7gt6L2A",
-      "schedules_run_url": "https://schedules.run/event/runman-running-with-management-2026"
-    },
-    {
-      "id": 4586,
-      "slug": "sierad-run-2026",
-      "title": "Sierad Run",
-      "date": "2026-12-04",
-      "held_at": "Sabtu, 05 Desember 2026",
-      "is_past": true,
-      "venue": "Taman Lampion Klaten",
-      "city": "Kabupaten Klaten",
-      "province": "Jawa Tengah",
-      "categories": [
-        "5K"
-      ],
-      "types": [
-        "Fun Run",
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://www.miladmu.com",
-      "schedules_run_url": "https://schedules.run/event/sierad-run-2026"
+      "badge": "verified",
+      "registration_url": "https://fonesport.id/GP100",
+      "schedules_run_url": "https://schedules.run/event/gede-pangrango-100-ultra-2026"
     },
     {
       "id": 3989,
@@ -249,10 +79,180 @@
       "schedules_run_url": "https://schedules.run/event/siksorogo-lawu-ultra-2026"
     },
     {
+      "id": 4643,
+      "slug": "tulungagung-fun-run-2026",
+      "title": "Tulungagung Fun Run",
+      "date": "2026-12-04",
+      "held_at": "Jumat, 04 Desember 2026 · 06:00",
+      "is_past": true,
+      "venue": "Taman Tugu Kartini",
+      "city": "Kabupaten Tulungagung",
+      "province": "Jawa Timur",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Fun Run",
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": null,
+      "schedules_run_url": "https://schedules.run/event/tulungagung-fun-run-2026"
+    },
+    {
+      "id": 4033,
+      "slug": "afterglow-run-fest-2026",
+      "title": "Afterglow Run & Fest",
+      "date": "2026-12-05",
+      "held_at": "Sabtu, 05 Desember 2026",
+      "is_past": true,
+      "venue": "Kawasan Rasuna Epicentrum",
+      "city": "Kota Jakarta Selatan",
+      "province": "DKI Jakarta",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Fun Run",
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://www.goersapp.com/events/afterglow-run-and-fest--afterglowrun",
+      "schedules_run_url": "https://schedules.run/event/afterglow-run-fest-2026"
+    },
+    {
+      "id": 4541,
+      "slug": "jelajah-rempah-2026",
+      "title": "Jelajah Rempah",
+      "date": "2026-12-05",
+      "held_at": "Sabtu, 05 Desember 2026",
+      "is_past": true,
+      "venue": "Gong Perdamaian",
+      "city": "Kota Ambon",
+      "province": "Maluku",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Fun Run",
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://bit.ly/JelajahRempah2026",
+      "schedules_run_url": "https://schedules.run/event/jelajah-rempah-2026"
+    },
+    {
+      "id": 4576,
+      "slug": "marina-fun-run-2026",
+      "title": "Marina Fun Run",
+      "date": "2026-12-05",
+      "held_at": "Sabtu, 05 Desember 2026",
+      "is_past": true,
+      "venue": "Pantai Marina",
+      "city": "Kota Semarang",
+      "province": "Jawa Tengah",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Fun Run",
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://www.mawarmotion.my.id",
+      "schedules_run_url": "https://schedules.run/event/marina-fun-run-2026"
+    },
+    {
+      "id": 3710,
+      "slug": "matias-fun-run-2026",
+      "title": "Matias Fun Run",
+      "date": "2026-12-05",
+      "held_at": "Sabtu, 05 Desember 2026",
+      "is_past": true,
+      "venue": "Gereja Katolik Santo Matias Rasul",
+      "city": "Kota Jakarta Barat",
+      "province": "DKI Jakarta",
+      "categories": [
+        "2.5K",
+        "4.5K"
+      ],
+      "types": [
+        "Fun Run",
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://linktr.ee/matiasfunrun2026",
+      "schedules_run_url": "https://schedules.run/event/matias-fun-run-2026"
+    },
+    {
+      "id": 2904,
+      "slug": "nusantarun-chapter-14-denpasar-karangasem-2026",
+      "title": "NusantaRun Chapter 14: Denpasar - Karangasem",
+      "date": "2026-12-05",
+      "held_at": "Sabtu, 05 Desember 2026—Minggu, 06 Desember 2026",
+      "is_past": true,
+      "venue": "TBA",
+      "city": "Kota Denpasar",
+      "province": "Bali",
+      "categories": [
+        "65K",
+        "95K"
+      ],
+      "types": [
+        "Road Run",
+        "Race",
+        "Ultra Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://www.nusantarun.com",
+      "schedules_run_url": "https://schedules.run/event/nusantarun-chapter-14-denpasar-karangasem-2026"
+    },
+    {
+      "id": 4597,
+      "slug": "runman-running-with-management-2026",
+      "title": "RUNMAN: Running with Management",
+      "date": "2026-12-05",
+      "held_at": "Sabtu, 05 Desember 2026 · 05:30",
+      "is_past": true,
+      "venue": "Lapangan Fakultas Ekonomi & Bisnis Universitas Kuningan",
+      "city": "Kabupaten Kuningan",
+      "province": "Jawa Barat",
+      "categories": [
+        "6K"
+      ],
+      "types": [
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://forms.gle/PXapfbyecn7gt6L2A",
+      "schedules_run_url": "https://schedules.run/event/runman-running-with-management-2026"
+    },
+    {
+      "id": 4586,
+      "slug": "sierad-run-2026",
+      "title": "Sierad Run",
+      "date": "2026-12-05",
+      "held_at": "Sabtu, 05 Desember 2026",
+      "is_past": true,
+      "venue": "Taman Lampion Klaten",
+      "city": "Kabupaten Klaten",
+      "province": "Jawa Tengah",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Fun Run",
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://www.miladmu.com",
+      "schedules_run_url": "https://schedules.run/event/sierad-run-2026"
+    },
+    {
       "id": 4475,
       "slug": "ybb-6k-fun-run-2026",
       "title": "YBB 6K Fun Run",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "held_at": "Sabtu, 05 Desember 2026",
       "is_past": true,
       "venue": "Komplek PU",
@@ -275,7 +275,7 @@
       "id": 4145,
       "slug": "5th-nagendra-run-2026",
       "title": "5TH Nagendra Run",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "held_at": "Minggu, 06 Desember 2026",
       "is_past": true,
       "venue": "Halaman Mapolresta Palu",
@@ -295,7 +295,7 @@
       "id": 4556,
       "slug": "avoskin-trail-run-series-3-2026",
       "title": "Avoskin Trail Run Series 3",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "held_at": "Minggu, 06 Desember 2026",
       "is_past": true,
       "venue": "Kaligriya Kaliurang",
@@ -310,516 +310,6 @@
       "badge": "unverified",
       "registration_url": "https://event.titipbayar.id/avoskintrailrun/",
       "schedules_run_url": "https://schedules.run/event/avoskin-trail-run-series-3-2026"
-    },
-    {
-      "id": 4458,
-      "slug": "banten-hype-run-2026",
-      "title": "Banten Hype Run",
-      "date": "2026-12-05",
-      "held_at": "Minggu, 06 Desember 2026",
-      "is_past": true,
-      "venue": "Pancaniti Alun-Alun Kabupaten Pandeglang",
-      "city": "Kabupaten Pandeglang",
-      "province": "Banten",
-      "categories": [
-        "10K"
-      ],
-      "types": [
-        "Race",
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": null,
-      "schedules_run_url": "https://schedules.run/event/banten-hype-run-2026"
-    },
-    {
-      "id": 4201,
-      "slug": "eramart-fun-run-2026",
-      "title": "Eramart Fun Run",
-      "date": "2026-12-05",
-      "held_at": "Minggu, 06 Desember 2026",
-      "is_past": true,
-      "venue": "GOR Kadrie Oening Sempaja",
-      "city": "Kota Samarinda",
-      "province": "Kalimantan Timur",
-      "categories": [
-        "5K",
-        "10K"
-      ],
-      "types": [
-        "Fun Run",
-        "Road Run",
-        "Race"
-      ],
-      "badge": "unverified",
-      "registration_url": null,
-      "schedules_run_url": "https://schedules.run/event/eramart-fun-run-2026"
-    },
-    {
-      "id": 4621,
-      "slug": "fmmb-fun-run-2026",
-      "title": "FMMB Fun Run",
-      "date": "2026-12-05",
-      "held_at": "Minggu, 06 Desember 2026 · 06:00—10:00",
-      "is_past": true,
-      "venue": "Masjid Asy-Syarif Al Azhar BSD",
-      "city": "Kota Tangerang Selatan",
-      "province": "Banten",
-      "categories": [
-        "5K"
-      ],
-      "types": [
-        "Fun Run",
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://forms.gle/ny8hz35v5wULoK1x7",
-      "schedules_run_url": "https://schedules.run/event/fmmb-fun-run-2026"
-    },
-    {
-      "id": 4534,
-      "slug": "fun-run-adira-run-2026",
-      "title": "Fun Run Adira Run",
-      "date": "2026-12-05",
-      "held_at": "Minggu, 06 Desember 2026",
-      "is_past": true,
-      "venue": "XT Square",
-      "city": "Kota Yogyakarta",
-      "province": "Daerah Istimewa Yogyakarta",
-      "categories": [
-        "3K",
-        "5K"
-      ],
-      "types": [
-        "Fun Run",
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://lawana.id/event/adira-run-2026",
-      "schedules_run_url": "https://schedules.run/event/fun-run-adira-run-2026"
-    },
-    {
-      "id": 4032,
-      "slug": "gorontalo-half-marathon-2026",
-      "title": "Gorontalo Half Marathon",
-      "date": "2026-12-05",
-      "held_at": "Minggu, 06 Desember 2026",
-      "is_past": true,
-      "venue": "TBA",
-      "city": "Kota Gorontalo",
-      "province": "Gorontalo",
-      "categories": [
-        "5K"
-      ],
-      "types": [
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://gorontalohalfmarathon.id",
-      "schedules_run_url": "https://schedules.run/event/gorontalo-half-marathon-2026"
-    },
-    {
-      "id": 3765,
-      "slug": "industropolis-run-2026",
-      "title": "Industropolis Run",
-      "date": "2026-12-05",
-      "held_at": "Minggu, 06 Desember 2026",
-      "is_past": true,
-      "venue": "TBA",
-      "city": "Kabupaten Batang",
-      "province": "Jawa Tengah",
-      "categories": [
-        "5K",
-        "10K",
-        "21K"
-      ],
-      "types": [
-        "Race",
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://industropolisrun.id",
-      "schedules_run_url": "https://schedules.run/event/industropolis-run-2026"
-    },
-    {
-      "id": 4584,
-      "slug": "infinity-run-2026",
-      "title": "Infinity Run",
-      "date": "2026-12-05",
-      "held_at": "Minggu, 06 Desember 2026",
-      "is_past": true,
-      "venue": "Universitas Bhayangkara Jakarta Raya (Kampus II)",
-      "city": "Kota Bekasi",
-      "province": "Jawa Barat",
-      "categories": [
-        "5K"
-      ],
-      "types": [
-        "Fun Run",
-        "Road Run",
-        "Race"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://docs.google.com/forms/d/e/1FAIpQLScVNji0veORHAWS5yhQtVxIWsn7spajTDPF42nFue5tSMhO_g/viewform",
-      "schedules_run_url": "https://schedules.run/event/infinity-run-2026"
-    },
-    {
-      "id": 4369,
-      "slug": "jogja-heritage-fun-run-upn-veteran-yogyakarta-2026",
-      "title": "Jogja Heritage Fun Run UPN \"Veteran\" Yogyakarta",
-      "date": "2026-12-05",
-      "held_at": "Minggu, 06 Desember 2026",
-      "is_past": true,
-      "venue": "Dewan Perwakilan Rakyat Daerah (DPRD) Daerah Istimewa Yogyakarta",
-      "city": "Kota Yogyakarta",
-      "province": "Daerah Istimewa Yogyakarta",
-      "categories": [
-        "3K",
-        "5K",
-        "10K"
-      ],
-      "types": [
-        "Fun Run",
-        "Road Run",
-        "Fun Walk"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://forms.gle/6DR21QGtXn2dhAq2A",
-      "schedules_run_url": "https://schedules.run/event/jogja-heritage-fun-run-upn-veteran-yogyakarta-2026"
-    },
-    {
-      "id": 4391,
-      "slug": "kutim-heritage-run-2026",
-      "title": "KUTIM Heritage Run",
-      "date": "2026-12-05",
-      "held_at": "Minggu, 06 Desember 2026",
-      "is_past": true,
-      "venue": "Taman Bukit Pandang Indah",
-      "city": "Kabupaten Kutai Timur",
-      "province": "Kalimantan Timur",
-      "categories": [
-        "5K"
-      ],
-      "types": [
-        "Fun Run",
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://docs.google.com/forms/d/1FR25Hljd8nt3RhDxcrWZYDHvmd3FS7zO4ViyiR5H2_s/edit",
-      "schedules_run_url": "https://schedules.run/event/kutim-heritage-run-2026"
-    },
-    {
-      "id": 4736,
-      "slug": "kukar-run-2026",
-      "title": "Kukar Run",
-      "date": "2026-12-05",
-      "held_at": "Minggu, 06 Desember 2026",
-      "is_past": true,
-      "venue": "Taman Kota Raja",
-      "city": "Kabupaten Kutai Kartanegara",
-      "province": "Kalimantan Timur",
-      "categories": [
-        "5K"
-      ],
-      "types": [
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://dispora.kukarkab.go.id",
-      "schedules_run_url": "https://schedules.run/event/kukar-run-2026"
-    },
-    {
-      "id": 4490,
-      "slug": "made-in-indonesia-run-2026",
-      "title": "Made in Indonesia Run",
-      "date": "2026-12-05",
-      "held_at": "Minggu, 06 Desember 2026",
-      "is_past": true,
-      "venue": "Bandar Udara Internasional Yogyakarta",
-      "city": "Kabupaten Kulon Progo",
-      "province": "Daerah Istimewa Yogyakarta",
-      "categories": [
-        "5K",
-        "10K"
-      ],
-      "types": [
-        "Road Run",
-        "Fun Run"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://madeinindonesia.id",
-      "schedules_run_url": "https://schedules.run/event/made-in-indonesia-run-2026"
-    },
-    {
-      "id": 4529,
-      "slug": "meratus-geopark-run-2026",
-      "title": "Meratus Geopark Run",
-      "date": "2026-12-05",
-      "held_at": "Minggu, 06 Desember 2026",
-      "is_past": true,
-      "venue": "Tahura Sultan Adam Mandiangin",
-      "city": "Kota Banjarbaru",
-      "province": "Kalimantan Selatan",
-      "categories": [
-        "6K",
-        "12K"
-      ],
-      "types": [
-        "Race",
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://bit.ly/meratusgeoparkrun2026",
-      "schedules_run_url": "https://schedules.run/event/meratus-geopark-run-2026"
-    },
-    {
-      "id": 3880,
-      "slug": "muna-berlari-2026",
-      "title": "Muna Berlari",
-      "date": "2026-12-05",
-      "held_at": "Minggu, 06 Desember 2026",
-      "is_past": true,
-      "venue": "Kota Raha",
-      "city": "Kabupaten Muna",
-      "province": "Sulawesi Tenggara",
-      "categories": [
-        "5K"
-      ],
-      "types": [
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": null,
-      "schedules_run_url": "https://schedules.run/event/muna-berlari-2026"
-    },
-    {
-      "id": 3756,
-      "slug": "pertamina-eco-runfest-2026",
-      "title": "Pertamina Eco RunFest",
-      "date": "2026-12-05",
-      "held_at": "Minggu, 06 Desember 2026",
-      "is_past": true,
-      "venue": "Parkir Timur Senayan",
-      "city": "Kota Jakarta Pusat",
-      "province": "DKI Jakarta",
-      "categories": [
-        "5K",
-        "10K",
-        "21K"
-      ],
-      "types": [
-        "Race",
-        "Road Run"
-      ],
-      "badge": "verified",
-      "registration_url": "https://pertaminaecorunfest.com/en/eco-run",
-      "schedules_run_url": "https://schedules.run/event/pertamina-eco-runfest-2026"
-    },
-    {
-      "id": 4286,
-      "slug": "run-for-palestine-2026",
-      "title": "Run For Palestine",
-      "date": "2026-12-05",
-      "held_at": "Minggu, 06 Desember 2026",
-      "is_past": true,
-      "venue": "Kantor Kecamatan Simo",
-      "city": "Kabupaten Boyolali",
-      "province": "Jawa Tengah",
-      "categories": [
-        "5K"
-      ],
-      "types": [
-        "Charity Run",
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": null,
-      "schedules_run_url": "https://schedules.run/event/run-for-palestine-2026"
-    },
-    {
-      "id": 4580,
-      "slug": "run-for-has-2026",
-      "title": "Run for HAS",
-      "date": "2026-12-05",
-      "held_at": "Minggu, 06 Desember 2026",
-      "is_past": true,
-      "venue": "Balai Kota Yogyakarta",
-      "city": "Kota Yogyakarta",
-      "province": "Daerah Istimewa Yogyakarta",
-      "categories": [
-        "5K"
-      ],
-      "types": [
-        "Fun Run",
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://nyebar.id/events/run-for-has-2026",
-      "schedules_run_url": "https://schedules.run/event/run-for-has-2026"
-    },
-    {
-      "id": 4573,
-      "slug": "run-for-transplant-2026",
-      "title": "Run for Transplant",
-      "date": "2026-12-05",
-      "held_at": "Minggu, 06 Desember 2026",
-      "is_past": true,
-      "venue": "CFD Sudirman",
-      "city": "Kota Jakarta Pusat",
-      "province": "DKI Jakarta",
-      "categories": [
-        "5K"
-      ],
-      "types": [
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://inatsrun.digitaltiket.com",
-      "schedules_run_url": "https://schedules.run/event/run-for-transplant-2026"
-    },
-    {
-      "id": 4361,
-      "slug": "sasak-kalcerun-2026",
-      "title": "Sasak Kalcerun",
-      "date": "2026-12-05",
-      "held_at": "Minggu, 06 Desember 2026",
-      "is_past": true,
-      "venue": "TVRI NTB",
-      "city": "Kota Mataram",
-      "province": "Nusa Tenggara Barat",
-      "categories": [
-        "5K"
-      ],
-      "types": [
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": null,
-      "schedules_run_url": "https://schedules.run/event/sasak-kalcerun-2026"
-    },
-    {
-      "id": 4052,
-      "slug": "she-runs-the-world-semarang-2026",
-      "title": "She Runs the World",
-      "date": "2026-12-05",
-      "held_at": "Minggu, 06 Desember 2026",
-      "is_past": true,
-      "venue": "Semarang Shopping Center",
-      "city": "Kota Semarang",
-      "province": "Jawa Tengah",
-      "categories": [
-        "5K"
-      ],
-      "types": [
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://sherunstheworld.id",
-      "schedules_run_url": "https://schedules.run/event/she-runs-the-world-semarang-2026"
-    },
-    {
-      "id": 4053,
-      "slug": "she-runs-the-world-sungai-penuh-2026",
-      "title": "She Runs the World",
-      "date": "2026-12-05",
-      "held_at": "Minggu, 06 Desember 2026",
-      "is_past": true,
-      "venue": "Store Heylocal Sungai Penuh Jambi",
-      "city": "Kota Sungai Penuh",
-      "province": "Jambi",
-      "categories": [
-        "5K"
-      ],
-      "types": [
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://sherunstheworld.id",
-      "schedules_run_url": "https://schedules.run/event/she-runs-the-world-sungai-penuh-2026"
-    },
-    {
-      "id": 4268,
-      "slug": "siak-half-marathon-2026",
-      "title": "Siak Half Marathon",
-      "date": "2026-12-05",
-      "held_at": "Minggu, 06 Desember 2026",
-      "is_past": true,
-      "venue": "TBA",
-      "city": "Kabupaten Siak",
-      "province": "Riau",
-      "categories": [
-        "5K",
-        "10K",
-        "21K"
-      ],
-      "types": [
-        "Road Run",
-        "Race"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://siakhalfmarathon.id",
-      "schedules_run_url": "https://schedules.run/event/siak-half-marathon-2026"
-    },
-    {
-      "id": 4530,
-      "slug": "srigonco-fun-run-2026",
-      "title": "Srigonco Fun Run",
-      "date": "2026-12-05",
-      "held_at": "Minggu, 06 Desember 2026",
-      "is_past": true,
-      "venue": "Jembatan Pelangi",
-      "city": "Kabupaten Malang",
-      "province": "Jawa Timur",
-      "categories": [
-        "5K"
-      ],
-      "types": [
-        "Fun Run",
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://docs.google.com/forms/d/e/1FAIpQLScJPG6yWajAReQXIDqmKhYEw2bLeOlYv_C2PNlYicrPKwG8rQ/viewform",
-      "schedules_run_url": "https://schedules.run/event/srigonco-fun-run-2026"
-    },
-    {
-      "id": 4289,
-      "slug": "ubp-run-2026",
-      "title": "UBP Run",
-      "date": "2026-12-05",
-      "held_at": "Minggu, 06 Desember 2026",
-      "is_past": true,
-      "venue": "TBA",
-      "city": "Kabupaten Karawang",
-      "province": "Jawa Barat",
-      "categories": [
-        "5K"
-      ],
-      "types": [
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": null,
-      "schedules_run_url": "https://schedules.run/event/ubp-run-2026"
-    },
-    {
-      "id": 4566,
-      "slug": "ukir-run-2026",
-      "title": "Ukir Run",
-      "date": "2026-12-05",
-      "held_at": "Minggu, 06 Desember 2026",
-      "is_past": true,
-      "venue": "Pendopo Kartini Kabupaten Jepara",
-      "city": "Kabupaten Jepara",
-      "province": "Jawa Tengah",
-      "categories": [
-        "5K"
-      ],
-      "types": [
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://protix.id/pesan/ukirrun2026/",
-      "schedules_run_url": "https://schedules.run/event/ukir-run-2026"
     },
     {
       "id": 3218,
@@ -846,6 +336,27 @@
       "schedules_run_url": "https://schedules.run/event/citraland-marathon-2026"
     },
     {
+      "id": 4458,
+      "slug": "banten-hype-run-2026",
+      "title": "Banten Hype Run",
+      "date": "2026-12-06",
+      "held_at": "Minggu, 06 Desember 2026",
+      "is_past": true,
+      "venue": "Pancaniti Alun-Alun Kabupaten Pandeglang",
+      "city": "Kabupaten Pandeglang",
+      "province": "Banten",
+      "categories": [
+        "10K"
+      ],
+      "types": [
+        "Race",
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": null,
+      "schedules_run_url": "https://schedules.run/event/banten-hype-run-2026"
+    },
+    {
       "id": 4418,
       "slug": "bela-color-run-2026",
       "title": "Bela Color Run",
@@ -867,10 +378,499 @@
       "schedules_run_url": "https://schedules.run/event/bela-color-run-2026"
     },
     {
+      "id": 4201,
+      "slug": "eramart-fun-run-2026",
+      "title": "Eramart Fun Run",
+      "date": "2026-12-06",
+      "held_at": "Minggu, 06 Desember 2026",
+      "is_past": true,
+      "venue": "GOR Kadrie Oening Sempaja",
+      "city": "Kota Samarinda",
+      "province": "Kalimantan Timur",
+      "categories": [
+        "5K",
+        "10K"
+      ],
+      "types": [
+        "Fun Run",
+        "Road Run",
+        "Race"
+      ],
+      "badge": "unverified",
+      "registration_url": null,
+      "schedules_run_url": "https://schedules.run/event/eramart-fun-run-2026"
+    },
+    {
+      "id": 4621,
+      "slug": "fmmb-fun-run-2026",
+      "title": "FMMB Fun Run",
+      "date": "2026-12-06",
+      "held_at": "Minggu, 06 Desember 2026 · 06:00—10:00",
+      "is_past": true,
+      "venue": "Masjid Asy-Syarif Al Azhar BSD",
+      "city": "Kota Tangerang Selatan",
+      "province": "Banten",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Fun Run",
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://forms.gle/ny8hz35v5wULoK1x7",
+      "schedules_run_url": "https://schedules.run/event/fmmb-fun-run-2026"
+    },
+    {
+      "id": 4534,
+      "slug": "fun-run-adira-run-2026",
+      "title": "Fun Run Adira Run",
+      "date": "2026-12-06",
+      "held_at": "Minggu, 06 Desember 2026",
+      "is_past": true,
+      "venue": "XT Square",
+      "city": "Kota Yogyakarta",
+      "province": "Daerah Istimewa Yogyakarta",
+      "categories": [
+        "3K",
+        "5K"
+      ],
+      "types": [
+        "Fun Run",
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://lawana.id/event/adira-run-2026",
+      "schedules_run_url": "https://schedules.run/event/fun-run-adira-run-2026"
+    },
+    {
+      "id": 4032,
+      "slug": "gorontalo-half-marathon-2026",
+      "title": "Gorontalo Half Marathon",
+      "date": "2026-12-06",
+      "held_at": "Minggu, 06 Desember 2026",
+      "is_past": true,
+      "venue": "TBA",
+      "city": "Kota Gorontalo",
+      "province": "Gorontalo",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://gorontalohalfmarathon.id",
+      "schedules_run_url": "https://schedules.run/event/gorontalo-half-marathon-2026"
+    },
+    {
+      "id": 3765,
+      "slug": "industropolis-run-2026",
+      "title": "Industropolis Run",
+      "date": "2026-12-06",
+      "held_at": "Minggu, 06 Desember 2026",
+      "is_past": true,
+      "venue": "TBA",
+      "city": "Kabupaten Batang",
+      "province": "Jawa Tengah",
+      "categories": [
+        "5K",
+        "10K",
+        "21K"
+      ],
+      "types": [
+        "Race",
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://industropolisrun.id",
+      "schedules_run_url": "https://schedules.run/event/industropolis-run-2026"
+    },
+    {
+      "id": 4584,
+      "slug": "infinity-run-2026",
+      "title": "Infinity Run",
+      "date": "2026-12-06",
+      "held_at": "Minggu, 06 Desember 2026",
+      "is_past": true,
+      "venue": "Universitas Bhayangkara Jakarta Raya (Kampus II)",
+      "city": "Kota Bekasi",
+      "province": "Jawa Barat",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Fun Run",
+        "Road Run",
+        "Race"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://docs.google.com/forms/d/e/1FAIpQLScVNji0veORHAWS5yhQtVxIWsn7spajTDPF42nFue5tSMhO_g/viewform",
+      "schedules_run_url": "https://schedules.run/event/infinity-run-2026"
+    },
+    {
+      "id": 4369,
+      "slug": "jogja-heritage-fun-run-upn-veteran-yogyakarta-2026",
+      "title": "Jogja Heritage Fun Run UPN \"Veteran\" Yogyakarta",
+      "date": "2026-12-06",
+      "held_at": "Minggu, 06 Desember 2026",
+      "is_past": true,
+      "venue": "Dewan Perwakilan Rakyat Daerah (DPRD) Daerah Istimewa Yogyakarta",
+      "city": "Kota Yogyakarta",
+      "province": "Daerah Istimewa Yogyakarta",
+      "categories": [
+        "3K",
+        "5K",
+        "10K"
+      ],
+      "types": [
+        "Fun Run",
+        "Road Run",
+        "Fun Walk"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://forms.gle/6DR21QGtXn2dhAq2A",
+      "schedules_run_url": "https://schedules.run/event/jogja-heritage-fun-run-upn-veteran-yogyakarta-2026"
+    },
+    {
+      "id": 4391,
+      "slug": "kutim-heritage-run-2026",
+      "title": "KUTIM Heritage Run",
+      "date": "2026-12-06",
+      "held_at": "Minggu, 06 Desember 2026",
+      "is_past": true,
+      "venue": "Taman Bukit Pandang Indah",
+      "city": "Kabupaten Kutai Timur",
+      "province": "Kalimantan Timur",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Fun Run",
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://docs.google.com/forms/d/1FR25Hljd8nt3RhDxcrWZYDHvmd3FS7zO4ViyiR5H2_s/edit",
+      "schedules_run_url": "https://schedules.run/event/kutim-heritage-run-2026"
+    },
+    {
+      "id": 4736,
+      "slug": "kukar-run-2026",
+      "title": "Kukar Run",
+      "date": "2026-12-06",
+      "held_at": "Minggu, 06 Desember 2026",
+      "is_past": true,
+      "venue": "Taman Kota Raja",
+      "city": "Kabupaten Kutai Kartanegara",
+      "province": "Kalimantan Timur",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://dispora.kukarkab.go.id",
+      "schedules_run_url": "https://schedules.run/event/kukar-run-2026"
+    },
+    {
+      "id": 4490,
+      "slug": "made-in-indonesia-run-2026",
+      "title": "Made in Indonesia Run",
+      "date": "2026-12-06",
+      "held_at": "Minggu, 06 Desember 2026",
+      "is_past": true,
+      "venue": "Bandar Udara Internasional Yogyakarta",
+      "city": "Kabupaten Kulon Progo",
+      "province": "Daerah Istimewa Yogyakarta",
+      "categories": [
+        "5K",
+        "10K"
+      ],
+      "types": [
+        "Road Run",
+        "Fun Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://madeinindonesia.id",
+      "schedules_run_url": "https://schedules.run/event/made-in-indonesia-run-2026"
+    },
+    {
+      "id": 4529,
+      "slug": "meratus-geopark-run-2026",
+      "title": "Meratus Geopark Run",
+      "date": "2026-12-06",
+      "held_at": "Minggu, 06 Desember 2026",
+      "is_past": true,
+      "venue": "Tahura Sultan Adam Mandiangin",
+      "city": "Kota Banjarbaru",
+      "province": "Kalimantan Selatan",
+      "categories": [
+        "6K",
+        "12K"
+      ],
+      "types": [
+        "Race",
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://bit.ly/meratusgeoparkrun2026",
+      "schedules_run_url": "https://schedules.run/event/meratus-geopark-run-2026"
+    },
+    {
+      "id": 3880,
+      "slug": "muna-berlari-2026",
+      "title": "Muna Berlari",
+      "date": "2026-12-06",
+      "held_at": "Minggu, 06 Desember 2026",
+      "is_past": true,
+      "venue": "Kota Raha",
+      "city": "Kabupaten Muna",
+      "province": "Sulawesi Tenggara",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": null,
+      "schedules_run_url": "https://schedules.run/event/muna-berlari-2026"
+    },
+    {
+      "id": 3756,
+      "slug": "pertamina-eco-runfest-2026",
+      "title": "Pertamina Eco RunFest",
+      "date": "2026-12-06",
+      "held_at": "Minggu, 06 Desember 2026",
+      "is_past": true,
+      "venue": "Parkir Timur Senayan",
+      "city": "Kota Jakarta Pusat",
+      "province": "DKI Jakarta",
+      "categories": [
+        "5K",
+        "10K",
+        "21K"
+      ],
+      "types": [
+        "Race",
+        "Road Run"
+      ],
+      "badge": "verified",
+      "registration_url": "https://pertaminaecorunfest.com/en/eco-run",
+      "schedules_run_url": "https://schedules.run/event/pertamina-eco-runfest-2026"
+    },
+    {
+      "id": 4286,
+      "slug": "run-for-palestine-2026",
+      "title": "Run For Palestine",
+      "date": "2026-12-06",
+      "held_at": "Minggu, 06 Desember 2026",
+      "is_past": true,
+      "venue": "Kantor Kecamatan Simo",
+      "city": "Kabupaten Boyolali",
+      "province": "Jawa Tengah",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Charity Run",
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": null,
+      "schedules_run_url": "https://schedules.run/event/run-for-palestine-2026"
+    },
+    {
+      "id": 4580,
+      "slug": "run-for-has-2026",
+      "title": "Run for HAS",
+      "date": "2026-12-06",
+      "held_at": "Minggu, 06 Desember 2026",
+      "is_past": true,
+      "venue": "Balai Kota Yogyakarta",
+      "city": "Kota Yogyakarta",
+      "province": "Daerah Istimewa Yogyakarta",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Fun Run",
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://nyebar.id/events/run-for-has-2026",
+      "schedules_run_url": "https://schedules.run/event/run-for-has-2026"
+    },
+    {
+      "id": 4573,
+      "slug": "run-for-transplant-2026",
+      "title": "Run for Transplant",
+      "date": "2026-12-06",
+      "held_at": "Minggu, 06 Desember 2026",
+      "is_past": true,
+      "venue": "CFD Sudirman",
+      "city": "Kota Jakarta Pusat",
+      "province": "DKI Jakarta",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://inatsrun.digitaltiket.com",
+      "schedules_run_url": "https://schedules.run/event/run-for-transplant-2026"
+    },
+    {
+      "id": 4361,
+      "slug": "sasak-kalcerun-2026",
+      "title": "Sasak Kalcerun",
+      "date": "2026-12-06",
+      "held_at": "Minggu, 06 Desember 2026",
+      "is_past": true,
+      "venue": "TVRI NTB",
+      "city": "Kota Mataram",
+      "province": "Nusa Tenggara Barat",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": null,
+      "schedules_run_url": "https://schedules.run/event/sasak-kalcerun-2026"
+    },
+    {
+      "id": 4052,
+      "slug": "she-runs-the-world-semarang-2026",
+      "title": "She Runs the World",
+      "date": "2026-12-06",
+      "held_at": "Minggu, 06 Desember 2026",
+      "is_past": true,
+      "venue": "Semarang Shopping Center",
+      "city": "Kota Semarang",
+      "province": "Jawa Tengah",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://sherunstheworld.id",
+      "schedules_run_url": "https://schedules.run/event/she-runs-the-world-semarang-2026"
+    },
+    {
+      "id": 4053,
+      "slug": "she-runs-the-world-sungai-penuh-2026",
+      "title": "She Runs the World",
+      "date": "2026-12-06",
+      "held_at": "Minggu, 06 Desember 2026",
+      "is_past": true,
+      "venue": "Store Heylocal Sungai Penuh Jambi",
+      "city": "Kota Sungai Penuh",
+      "province": "Jambi",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://sherunstheworld.id",
+      "schedules_run_url": "https://schedules.run/event/she-runs-the-world-sungai-penuh-2026"
+    },
+    {
+      "id": 4268,
+      "slug": "siak-half-marathon-2026",
+      "title": "Siak Half Marathon",
+      "date": "2026-12-06",
+      "held_at": "Minggu, 06 Desember 2026",
+      "is_past": true,
+      "venue": "TBA",
+      "city": "Kabupaten Siak",
+      "province": "Riau",
+      "categories": [
+        "5K",
+        "10K",
+        "21K"
+      ],
+      "types": [
+        "Road Run",
+        "Race"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://siakhalfmarathon.id",
+      "schedules_run_url": "https://schedules.run/event/siak-half-marathon-2026"
+    },
+    {
+      "id": 4530,
+      "slug": "srigonco-fun-run-2026",
+      "title": "Srigonco Fun Run",
+      "date": "2026-12-06",
+      "held_at": "Minggu, 06 Desember 2026",
+      "is_past": true,
+      "venue": "Jembatan Pelangi",
+      "city": "Kabupaten Malang",
+      "province": "Jawa Timur",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Fun Run",
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://docs.google.com/forms/d/e/1FAIpQLScJPG6yWajAReQXIDqmKhYEw2bLeOlYv_C2PNlYicrPKwG8rQ/viewform",
+      "schedules_run_url": "https://schedules.run/event/srigonco-fun-run-2026"
+    },
+    {
+      "id": 4289,
+      "slug": "ubp-run-2026",
+      "title": "UBP Run",
+      "date": "2026-12-06",
+      "held_at": "Minggu, 06 Desember 2026",
+      "is_past": true,
+      "venue": "TBA",
+      "city": "Kabupaten Karawang",
+      "province": "Jawa Barat",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": null,
+      "schedules_run_url": "https://schedules.run/event/ubp-run-2026"
+    },
+    {
+      "id": 4566,
+      "slug": "ukir-run-2026",
+      "title": "Ukir Run",
+      "date": "2026-12-06",
+      "held_at": "Minggu, 06 Desember 2026",
+      "is_past": true,
+      "venue": "Pendopo Kartini Kabupaten Jepara",
+      "city": "Kabupaten Jepara",
+      "province": "Jawa Tengah",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://protix.id/pesan/ukirrun2026/",
+      "schedules_run_url": "https://schedules.run/event/ukir-run-2026"
+    },
+    {
       "id": 4598,
       "slug": "arkadewi-fun-run-2026",
       "title": "Arkadewi Fun Run",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "held_at": "Sabtu, 12 Desember 2026",
       "is_past": true,
       "venue": "Arkadewi Boutique Hotel Prawirotaman",
@@ -892,7 +892,7 @@
       "id": 4348,
       "slug": "bali-coast-trail-2026",
       "title": "Bali Coast Trail",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "held_at": "Sabtu, 12 Desember 2026",
       "is_past": true,
       "venue": "TBA",
@@ -911,265 +911,6 @@
       "badge": "unverified",
       "registration_url": "https://balicoasttrail.com",
       "schedules_run_url": "https://schedules.run/event/bali-coast-trail-2026"
-    },
-    {
-      "id": 4607,
-      "slug": "fun-circuit-challenge-20-2026",
-      "title": "Fun Circuit Challenge 2.0",
-      "date": "2026-12-11",
-      "held_at": "Sabtu, 12 Desember 2026",
-      "is_past": true,
-      "venue": "Kuningan Citymall",
-      "city": "Kota Jakarta Selatan",
-      "province": "DKI Jakarta",
-      "categories": [
-        "5K"
-      ],
-      "types": [
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": null,
-      "schedules_run_url": "https://schedules.run/event/fun-circuit-challenge-20-2026"
-    },
-    {
-      "id": 4368,
-      "slug": "ks-fun-run-2026",
-      "title": "KS Fun Run",
-      "date": "2026-12-11",
-      "held_at": "Sabtu, 12 Desember 2026",
-      "is_past": true,
-      "venue": "Kiara Artha Park",
-      "city": "Kota Bandung",
-      "province": "Jawa Barat",
-      "categories": [
-        "5K"
-      ],
-      "types": [
-        "Fun Run",
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://www.bprks.co.id",
-      "schedules_run_url": "https://schedules.run/event/ks-fun-run-2026"
-    },
-    {
-      "id": 4637,
-      "slug": "mrdiy-run-surabaya-2026",
-      "title": "MR.D.I.Y. Run Surabaya",
-      "date": "2026-12-11",
-      "held_at": "Sabtu, 12 Desember 2026",
-      "is_past": true,
-      "venue": "Grand City Convex",
-      "city": "Kota Surabaya",
-      "province": "Jawa Timur",
-      "categories": [
-        "1.5K",
-        "5K"
-      ],
-      "types": [
-        "Fun Run",
-        "Road Run"
-      ],
-      "badge": "verified",
-      "registration_url": "https://beyondrun.com/leaderboards?event=MR.D.I.Y.RUN2026-Surabaya",
-      "schedules_run_url": "https://schedules.run/event/mrdiy-run-surabaya-2026"
-    },
-    {
-      "id": 4606,
-      "slug": "muhammadiyah-tuban-walk-run-2026",
-      "title": "Muhammadiyah Tuban Walk & Run",
-      "date": "2026-12-11",
-      "held_at": "Sabtu, 12 Desember 2026 · 05:30",
-      "is_past": true,
-      "venue": "GOR Rangga Jaya Anoraga",
-      "city": "Kabupaten Tuban",
-      "province": "Jawa Timur",
-      "categories": [
-        "5K"
-      ],
-      "types": [
-        "Fun Run",
-        "Fun Walk",
-        "Road Run",
-        "Race"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://muhammadiyahtuban.or.id",
-      "schedules_run_url": "https://schedules.run/event/muhammadiyah-tuban-walk-run-2026"
-    },
-    {
-      "id": 4571,
-      "slug": "rsud-lawang-health-fest-2026",
-      "title": "RSUD Lawang Health Fest",
-      "date": "2026-12-11",
-      "held_at": "Sabtu, 12 Desember 2026",
-      "is_past": true,
-      "venue": "RSUD Lawang Kabupaten Malang",
-      "city": "Kabupaten Malang",
-      "province": "Jawa Timur",
-      "categories": [
-        "5K"
-      ],
-      "types": [
-        "Fun Run",
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://rsud-lawang.malangkab.go.id",
-      "schedules_run_url": "https://schedules.run/event/rsud-lawang-health-fest-2026"
-    },
-    {
-      "id": 4620,
-      "slug": "stufest-run-2026",
-      "title": "Stufest Run",
-      "date": "2026-12-11",
-      "held_at": "Sabtu, 12 Desember 2026 · 06:00",
-      "is_past": true,
-      "venue": "Universitas Islam Indonesia",
-      "city": "Kabupaten Sleman",
-      "province": "Daerah Istimewa Yogyakarta",
-      "categories": [
-        "5K",
-        "10K"
-      ],
-      "types": [
-        "Fun Run",
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://uii.id/stufest2027",
-      "schedules_run_url": "https://schedules.run/event/stufest-run-2026"
-    },
-    {
-      "id": 4594,
-      "slug": "the-titans-fun-run-2026",
-      "title": "The Titans Fun Run",
-      "date": "2026-12-11",
-      "held_at": "Sabtu, 12 Desember 2026",
-      "is_past": true,
-      "venue": "Taman Mini Indonesia Indah",
-      "city": "Kota Jakarta Timur",
-      "province": "DKI Jakarta",
-      "categories": [
-        "3K"
-      ],
-      "types": [
-        "Fun Run",
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://linktr.ee/thetitans2dekade",
-      "schedules_run_url": "https://schedules.run/event/the-titans-fun-run-2026"
-    },
-    {
-      "id": 4583,
-      "slug": "vivere-hotel-fun-run-2026",
-      "title": "Vivere Hotel Fun Run",
-      "date": "2026-12-11",
-      "held_at": "Sabtu, 12 Desember 2026 · 06:00",
-      "is_past": true,
-      "venue": "Vivere Hotel ARTOTEL Curated",
-      "city": "Kota Tangerang",
-      "province": "Banten",
-      "categories": [
-        "5K"
-      ],
-      "types": [
-        "Fun Run",
-        "Road Run",
-        "Race"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://www.wootix.id/queue/third-emotion-running",
-      "schedules_run_url": "https://schedules.run/event/vivere-hotel-fun-run-2026"
-    },
-    {
-      "id": 4395,
-      "slug": "air-force-run-2026",
-      "title": "Air Force Run",
-      "date": "2026-12-12",
-      "held_at": "Minggu, 13 Desember 2026",
-      "is_past": true,
-      "venue": "Lanud Halim Perdanakusuma",
-      "city": "Kota Jakarta Timur",
-      "province": "DKI Jakarta",
-      "categories": [
-        "5K",
-        "10K"
-      ],
-      "types": [
-        "Road Run",
-        "Race"
-      ],
-      "badge": "verified",
-      "registration_url": "https://airforcerun96.com",
-      "schedules_run_url": "https://schedules.run/event/air-force-run-2026"
-    },
-    {
-      "id": 4629,
-      "slug": "baron-10k-2026",
-      "title": "Baron 10K",
-      "date": "2026-12-12",
-      "held_at": "Minggu, 13 Desember 2026",
-      "is_past": true,
-      "venue": "Pantai Baron",
-      "city": "Kabupaten Gunungkidul",
-      "province": "Daerah Istimewa Yogyakarta",
-      "categories": [
-        "3K",
-        "10K"
-      ],
-      "types": [
-        "Road Run",
-        "Race"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://baron10k.youthsports.id",
-      "schedules_run_url": "https://schedules.run/event/baron-10k-2026"
-    },
-    {
-      "id": 3988,
-      "slug": "barurejo-village-fun-run-2026",
-      "title": "Barurejo Village Fun Run",
-      "date": "2026-12-12",
-      "held_at": "Minggu, 13 Desember 2026",
-      "is_past": true,
-      "venue": "Desa Barurejo",
-      "city": "Kabupaten Banyuwangi",
-      "province": "Jawa Timur",
-      "categories": [
-        "6K"
-      ],
-      "types": [
-        "Fun Run",
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://forms.gle/QVuDAzTTKsnGEQxt8",
-      "schedules_run_url": "https://schedules.run/event/barurejo-village-fun-run-2026"
-    },
-    {
-      "id": 4242,
-      "slug": "barurejo-village-fun-run-6k-2026",
-      "title": "Barurejo Village Fun Run 6K",
-      "date": "2026-12-12",
-      "held_at": "Minggu, 13 Desember 2026",
-      "is_past": true,
-      "venue": "Desa Barurejo",
-      "city": "Kabupaten Banyuwangi",
-      "province": "Jawa Timur",
-      "categories": [
-        "6K"
-      ],
-      "types": [
-        "Fun Run",
-        "Road Run",
-        "Race"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://docs.google.com/forms/d/e/1FAIpQLSf8PQRIQAOmKH6MWvbn9g53PMYPl6yYMYNrYclFz_thPCGpiA/viewform",
-      "schedules_run_url": "https://schedules.run/event/barurejo-village-fun-run-6k-2026"
     },
     {
       "id": 4107,
@@ -1193,72 +934,6 @@
       "schedules_run_url": "https://schedules.run/event/batam-night-run-vol-3-2026"
     },
     {
-      "id": 4546,
-      "slug": "bima-cepu-run-fest-2026",
-      "title": "Bima Cepu Run Fest",
-      "date": "2026-12-12",
-      "held_at": "Minggu, 13 Desember 2026",
-      "is_past": true,
-      "venue": "Stadion PPSDM Migas",
-      "city": "Kabupaten Blora",
-      "province": "Jawa Tengah",
-      "categories": [
-        "5K",
-        "10K"
-      ],
-      "types": [
-        "Race",
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://www.bimacepurun.com",
-      "schedules_run_url": "https://schedules.run/event/bima-cepu-run-fest-2026"
-    },
-    {
-      "id": 4062,
-      "slug": "bondowoso10k-2026",
-      "title": "Bondowoso10K",
-      "date": "2026-12-12",
-      "held_at": "Minggu, 13 Desember 2026",
-      "is_past": true,
-      "venue": "Citiplaza Bondowoso",
-      "city": "Kabupaten Bondowoso",
-      "province": "Jawa Timur",
-      "categories": [
-        "1K",
-        "5K",
-        "10K"
-      ],
-      "types": [
-        "Race",
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://gelar.in/event/bws10k/",
-      "schedules_run_url": "https://schedules.run/event/bondowoso10k-2026"
-    },
-    {
-      "id": 4518,
-      "slug": "cirebon-run-10k-2026",
-      "title": "Cirebon Run 10K",
-      "date": "2026-12-12",
-      "held_at": "Minggu, 13 Desember 2026",
-      "is_past": true,
-      "venue": "TBA",
-      "city": "Kota Cirebon",
-      "province": "Jawa Barat",
-      "categories": [
-        "10K"
-      ],
-      "types": [
-        "Race",
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://s.id/cirebonrun10k?s=qr",
-      "schedules_run_url": "https://schedules.run/event/cirebon-run-10k-2026"
-    },
-    {
       "id": 4100,
       "slug": "color-night-run-malang-2026",
       "title": "Color Night Run Malang",
@@ -1280,133 +955,24 @@
       "schedules_run_url": "https://schedules.run/event/color-night-run-malang-2026"
     },
     {
-      "id": 4609,
-      "slug": "dharmawangsa-fun-run-2026",
-      "title": "Dharmawangsa Fun Run",
+      "id": 4607,
+      "slug": "fun-circuit-challenge-20-2026",
+      "title": "Fun Circuit Challenge 2.0",
       "date": "2026-12-12",
-      "held_at": "Minggu, 13 Desember 2026 · 06:00",
+      "held_at": "Sabtu, 12 Desember 2026",
       "is_past": true,
-      "venue": "Taman Kebun Bunga",
-      "city": "Kota Medan",
-      "province": "Sumatera Utara",
+      "venue": "Kuningan Citymall",
+      "city": "Kota Jakarta Selatan",
+      "province": "DKI Jakarta",
       "categories": [
         "5K"
       ],
       "types": [
-        "Fun Run",
         "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://bit.ly/4yZtbae?r=qr",
-      "schedules_run_url": "https://schedules.run/event/dharmawangsa-fun-run-2026"
-    },
-    {
-      "id": 4449,
-      "slug": "fun-run-by-eventsy-creative-2026",
-      "title": "Fun Run by Eventsy Creative",
-      "date": "2026-12-12",
-      "held_at": "Minggu, 13 Desember 2026",
-      "is_past": true,
-      "venue": "Taman Sari - Wilhelmina Park",
-      "city": "Kota Pangkal Pinang",
-      "province": "Kepulauan Bangka Belitung",
-      "categories": [
-        "5K"
-      ],
-      "types": [
-        "Fun Run",
-        "Road Run",
-        "Race"
       ],
       "badge": "unverified",
       "registration_url": null,
-      "schedules_run_url": "https://schedules.run/event/fun-run-by-eventsy-creative-2026"
-    },
-    {
-      "id": 4499,
-      "slug": "gogo-run-2026",
-      "title": "Gogo Run",
-      "date": "2026-12-12",
-      "held_at": "Minggu, 13 Desember 2026",
-      "is_past": true,
-      "venue": "K Square Mall Batam",
-      "city": "Kota Batam",
-      "province": "Kepulauan Riau",
-      "categories": [
-        "10K"
-      ],
-      "types": [
-        "Race",
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://my.raceresult.com/426982/info",
-      "schedules_run_url": "https://schedules.run/event/gogo-run-2026"
-    },
-    {
-      "id": 4650,
-      "slug": "hodi-run-2026",
-      "title": "HODI Run",
-      "date": "2026-12-12",
-      "held_at": "Minggu, 13 Desember 2026",
-      "is_past": true,
-      "venue": "Optik Hodi by Visual Space",
-      "city": "Kota Magelang",
-      "province": "Jawa Tengah",
-      "categories": [
-        "8K"
-      ],
-      "types": [
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://optikhodi.com",
-      "schedules_run_url": "https://schedules.run/event/hodi-run-2026"
-    },
-    {
-      "id": 4610,
-      "slug": "ika-ukdc-run-walk-2026",
-      "title": "IKA UKDC Run & Walk",
-      "date": "2026-12-12",
-      "held_at": "Minggu, 13 Desember 2026",
-      "is_past": true,
-      "venue": "Universitas Katolik Darma Cendika",
-      "city": "Kota Surabaya",
-      "province": "Jawa Timur",
-      "categories": [
-        "5K"
-      ],
-      "types": [
-        "Race",
-        "Road Run",
-        "Fun Run",
-        "Fun Walk"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://lynk.id/dcrunwalk/je7z36moq877",
-      "schedules_run_url": "https://schedules.run/event/ika-ukdc-run-walk-2026"
-    },
-    {
-      "id": 4552,
-      "slug": "itsk-run-2026",
-      "title": "ITSK Run",
-      "date": "2026-12-12",
-      "held_at": "Minggu, 13 Desember 2026",
-      "is_past": true,
-      "venue": "Kampus 2 ITSK RS dr. Soepraoen",
-      "city": "Kota Malang",
-      "province": "Jawa Timur",
-      "categories": [
-        "5K",
-        "10K"
-      ],
-      "types": [
-        "Fun Run",
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://www.itsk.run",
-      "schedules_run_url": "https://schedules.run/event/itsk-run-2026"
+      "schedules_run_url": "https://schedules.run/event/fun-circuit-challenge-20-2026"
     },
     {
       "id": 4377,
@@ -1430,10 +996,444 @@
       "schedules_run_url": "https://schedules.run/event/iyog-night-run-5k-2026"
     },
     {
+      "id": 4368,
+      "slug": "ks-fun-run-2026",
+      "title": "KS Fun Run",
+      "date": "2026-12-12",
+      "held_at": "Sabtu, 12 Desember 2026",
+      "is_past": true,
+      "venue": "Kiara Artha Park",
+      "city": "Kota Bandung",
+      "province": "Jawa Barat",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Fun Run",
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://www.bprks.co.id",
+      "schedules_run_url": "https://schedules.run/event/ks-fun-run-2026"
+    },
+    {
+      "id": 4637,
+      "slug": "mrdiy-run-surabaya-2026",
+      "title": "MR.D.I.Y. Run Surabaya",
+      "date": "2026-12-12",
+      "held_at": "Sabtu, 12 Desember 2026",
+      "is_past": true,
+      "venue": "Grand City Convex",
+      "city": "Kota Surabaya",
+      "province": "Jawa Timur",
+      "categories": [
+        "1.5K",
+        "5K"
+      ],
+      "types": [
+        "Fun Run",
+        "Road Run"
+      ],
+      "badge": "verified",
+      "registration_url": "https://beyondrun.com/leaderboards?event=MR.D.I.Y.RUN2026-Surabaya",
+      "schedules_run_url": "https://schedules.run/event/mrdiy-run-surabaya-2026"
+    },
+    {
+      "id": 4606,
+      "slug": "muhammadiyah-tuban-walk-run-2026",
+      "title": "Muhammadiyah Tuban Walk & Run",
+      "date": "2026-12-12",
+      "held_at": "Sabtu, 12 Desember 2026 · 05:30",
+      "is_past": true,
+      "venue": "GOR Rangga Jaya Anoraga",
+      "city": "Kabupaten Tuban",
+      "province": "Jawa Timur",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Fun Run",
+        "Fun Walk",
+        "Road Run",
+        "Race"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://muhammadiyahtuban.or.id",
+      "schedules_run_url": "https://schedules.run/event/muhammadiyah-tuban-walk-run-2026"
+    },
+    {
+      "id": 4571,
+      "slug": "rsud-lawang-health-fest-2026",
+      "title": "RSUD Lawang Health Fest",
+      "date": "2026-12-12",
+      "held_at": "Sabtu, 12 Desember 2026",
+      "is_past": true,
+      "venue": "RSUD Lawang Kabupaten Malang",
+      "city": "Kabupaten Malang",
+      "province": "Jawa Timur",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Fun Run",
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://rsud-lawang.malangkab.go.id",
+      "schedules_run_url": "https://schedules.run/event/rsud-lawang-health-fest-2026"
+    },
+    {
+      "id": 4620,
+      "slug": "stufest-run-2026",
+      "title": "Stufest Run",
+      "date": "2026-12-12",
+      "held_at": "Sabtu, 12 Desember 2026 · 06:00",
+      "is_past": true,
+      "venue": "Universitas Islam Indonesia",
+      "city": "Kabupaten Sleman",
+      "province": "Daerah Istimewa Yogyakarta",
+      "categories": [
+        "5K",
+        "10K"
+      ],
+      "types": [
+        "Fun Run",
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://uii.id/stufest2027",
+      "schedules_run_url": "https://schedules.run/event/stufest-run-2026"
+    },
+    {
+      "id": 4594,
+      "slug": "the-titans-fun-run-2026",
+      "title": "The Titans Fun Run",
+      "date": "2026-12-12",
+      "held_at": "Sabtu, 12 Desember 2026",
+      "is_past": true,
+      "venue": "Taman Mini Indonesia Indah",
+      "city": "Kota Jakarta Timur",
+      "province": "DKI Jakarta",
+      "categories": [
+        "3K"
+      ],
+      "types": [
+        "Fun Run",
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://linktr.ee/thetitans2dekade",
+      "schedules_run_url": "https://schedules.run/event/the-titans-fun-run-2026"
+    },
+    {
+      "id": 4583,
+      "slug": "vivere-hotel-fun-run-2026",
+      "title": "Vivere Hotel Fun Run",
+      "date": "2026-12-12",
+      "held_at": "Sabtu, 12 Desember 2026 · 06:00",
+      "is_past": true,
+      "venue": "Vivere Hotel ARTOTEL Curated",
+      "city": "Kota Tangerang",
+      "province": "Banten",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Fun Run",
+        "Road Run",
+        "Race"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://www.wootix.id/queue/third-emotion-running",
+      "schedules_run_url": "https://schedules.run/event/vivere-hotel-fun-run-2026"
+    },
+    {
+      "id": 4395,
+      "slug": "air-force-run-2026",
+      "title": "Air Force Run",
+      "date": "2026-12-13",
+      "held_at": "Minggu, 13 Desember 2026",
+      "is_past": true,
+      "venue": "Lanud Halim Perdanakusuma",
+      "city": "Kota Jakarta Timur",
+      "province": "DKI Jakarta",
+      "categories": [
+        "5K",
+        "10K"
+      ],
+      "types": [
+        "Road Run",
+        "Race"
+      ],
+      "badge": "verified",
+      "registration_url": "https://airforcerun96.com",
+      "schedules_run_url": "https://schedules.run/event/air-force-run-2026"
+    },
+    {
+      "id": 4629,
+      "slug": "baron-10k-2026",
+      "title": "Baron 10K",
+      "date": "2026-12-13",
+      "held_at": "Minggu, 13 Desember 2026",
+      "is_past": true,
+      "venue": "Pantai Baron",
+      "city": "Kabupaten Gunungkidul",
+      "province": "Daerah Istimewa Yogyakarta",
+      "categories": [
+        "3K",
+        "10K"
+      ],
+      "types": [
+        "Road Run",
+        "Race"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://baron10k.youthsports.id",
+      "schedules_run_url": "https://schedules.run/event/baron-10k-2026"
+    },
+    {
+      "id": 3988,
+      "slug": "barurejo-village-fun-run-2026",
+      "title": "Barurejo Village Fun Run",
+      "date": "2026-12-13",
+      "held_at": "Minggu, 13 Desember 2026",
+      "is_past": true,
+      "venue": "Desa Barurejo",
+      "city": "Kabupaten Banyuwangi",
+      "province": "Jawa Timur",
+      "categories": [
+        "6K"
+      ],
+      "types": [
+        "Fun Run",
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://forms.gle/QVuDAzTTKsnGEQxt8",
+      "schedules_run_url": "https://schedules.run/event/barurejo-village-fun-run-2026"
+    },
+    {
+      "id": 4242,
+      "slug": "barurejo-village-fun-run-6k-2026",
+      "title": "Barurejo Village Fun Run 6K",
+      "date": "2026-12-13",
+      "held_at": "Minggu, 13 Desember 2026",
+      "is_past": true,
+      "venue": "Desa Barurejo",
+      "city": "Kabupaten Banyuwangi",
+      "province": "Jawa Timur",
+      "categories": [
+        "6K"
+      ],
+      "types": [
+        "Fun Run",
+        "Road Run",
+        "Race"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://docs.google.com/forms/d/e/1FAIpQLSf8PQRIQAOmKH6MWvbn9g53PMYPl6yYMYNrYclFz_thPCGpiA/viewform",
+      "schedules_run_url": "https://schedules.run/event/barurejo-village-fun-run-6k-2026"
+    },
+    {
+      "id": 4546,
+      "slug": "bima-cepu-run-fest-2026",
+      "title": "Bima Cepu Run Fest",
+      "date": "2026-12-13",
+      "held_at": "Minggu, 13 Desember 2026",
+      "is_past": true,
+      "venue": "Stadion PPSDM Migas",
+      "city": "Kabupaten Blora",
+      "province": "Jawa Tengah",
+      "categories": [
+        "5K",
+        "10K"
+      ],
+      "types": [
+        "Race",
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://www.bimacepurun.com",
+      "schedules_run_url": "https://schedules.run/event/bima-cepu-run-fest-2026"
+    },
+    {
+      "id": 4062,
+      "slug": "bondowoso10k-2026",
+      "title": "Bondowoso10K",
+      "date": "2026-12-13",
+      "held_at": "Minggu, 13 Desember 2026",
+      "is_past": true,
+      "venue": "Citiplaza Bondowoso",
+      "city": "Kabupaten Bondowoso",
+      "province": "Jawa Timur",
+      "categories": [
+        "1K",
+        "5K",
+        "10K"
+      ],
+      "types": [
+        "Race",
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://gelar.in/event/bws10k/",
+      "schedules_run_url": "https://schedules.run/event/bondowoso10k-2026"
+    },
+    {
+      "id": 4518,
+      "slug": "cirebon-run-10k-2026",
+      "title": "Cirebon Run 10K",
+      "date": "2026-12-13",
+      "held_at": "Minggu, 13 Desember 2026",
+      "is_past": true,
+      "venue": "TBA",
+      "city": "Kota Cirebon",
+      "province": "Jawa Barat",
+      "categories": [
+        "10K"
+      ],
+      "types": [
+        "Race",
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://s.id/cirebonrun10k?s=qr",
+      "schedules_run_url": "https://schedules.run/event/cirebon-run-10k-2026"
+    },
+    {
+      "id": 4609,
+      "slug": "dharmawangsa-fun-run-2026",
+      "title": "Dharmawangsa Fun Run",
+      "date": "2026-12-13",
+      "held_at": "Minggu, 13 Desember 2026 · 06:00",
+      "is_past": true,
+      "venue": "Taman Kebun Bunga",
+      "city": "Kota Medan",
+      "province": "Sumatera Utara",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Fun Run",
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://bit.ly/4yZtbae?r=qr",
+      "schedules_run_url": "https://schedules.run/event/dharmawangsa-fun-run-2026"
+    },
+    {
+      "id": 4449,
+      "slug": "fun-run-by-eventsy-creative-2026",
+      "title": "Fun Run by Eventsy Creative",
+      "date": "2026-12-13",
+      "held_at": "Minggu, 13 Desember 2026",
+      "is_past": true,
+      "venue": "Taman Sari - Wilhelmina Park",
+      "city": "Kota Pangkal Pinang",
+      "province": "Kepulauan Bangka Belitung",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Fun Run",
+        "Road Run",
+        "Race"
+      ],
+      "badge": "unverified",
+      "registration_url": null,
+      "schedules_run_url": "https://schedules.run/event/fun-run-by-eventsy-creative-2026"
+    },
+    {
+      "id": 4499,
+      "slug": "gogo-run-2026",
+      "title": "Gogo Run",
+      "date": "2026-12-13",
+      "held_at": "Minggu, 13 Desember 2026",
+      "is_past": true,
+      "venue": "K Square Mall Batam",
+      "city": "Kota Batam",
+      "province": "Kepulauan Riau",
+      "categories": [
+        "10K"
+      ],
+      "types": [
+        "Race",
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://my.raceresult.com/426982/info",
+      "schedules_run_url": "https://schedules.run/event/gogo-run-2026"
+    },
+    {
+      "id": 4650,
+      "slug": "hodi-run-2026",
+      "title": "HODI Run",
+      "date": "2026-12-13",
+      "held_at": "Minggu, 13 Desember 2026",
+      "is_past": true,
+      "venue": "Optik Hodi by Visual Space",
+      "city": "Kota Magelang",
+      "province": "Jawa Tengah",
+      "categories": [
+        "8K"
+      ],
+      "types": [
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://optikhodi.com",
+      "schedules_run_url": "https://schedules.run/event/hodi-run-2026"
+    },
+    {
+      "id": 4610,
+      "slug": "ika-ukdc-run-walk-2026",
+      "title": "IKA UKDC Run & Walk",
+      "date": "2026-12-13",
+      "held_at": "Minggu, 13 Desember 2026",
+      "is_past": true,
+      "venue": "Universitas Katolik Darma Cendika",
+      "city": "Kota Surabaya",
+      "province": "Jawa Timur",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Race",
+        "Road Run",
+        "Fun Run",
+        "Fun Walk"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://lynk.id/dcrunwalk/je7z36moq877",
+      "schedules_run_url": "https://schedules.run/event/ika-ukdc-run-walk-2026"
+    },
+    {
+      "id": 4552,
+      "slug": "itsk-run-2026",
+      "title": "ITSK Run",
+      "date": "2026-12-13",
+      "held_at": "Minggu, 13 Desember 2026",
+      "is_past": true,
+      "venue": "Kampus 2 ITSK RS dr. Soepraoen",
+      "city": "Kota Malang",
+      "province": "Jawa Timur",
+      "categories": [
+        "5K",
+        "10K"
+      ],
+      "types": [
+        "Fun Run",
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://www.itsk.run",
+      "schedules_run_url": "https://schedules.run/event/itsk-run-2026"
+    },
+    {
       "id": 4600,
       "slug": "jekate-running-by-pam-jaya-2026",
       "title": "Jekate Running by PAM JAYA",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "held_at": "Minggu, 13 Desember 2026",
       "is_past": true,
       "venue": "Kantor Wali Kota Jakarta Selatan",
@@ -1454,7 +1454,7 @@
       "id": 4282,
       "slug": "knpi-jombang-run-2026",
       "title": "KNPI Jombang Run",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "held_at": "Minggu, 13 Desember 2026",
       "is_past": true,
       "venue": "Ringin Contong Monument",
@@ -1474,7 +1474,7 @@
       "id": 4412,
       "slug": "knpi-jombang-run-5k-2026",
       "title": "KNPI Jombang Run 5K",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "held_at": "Minggu, 13 Desember 2026",
       "is_past": true,
       "venue": "Taman Kota Ringin Contong",
@@ -1494,7 +1494,7 @@
       "id": 4672,
       "slug": "kpi-fun-run-rhythm-of-the-run-2026",
       "title": "KPI Fun Run: Rhythm of the Run",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "held_at": "Minggu, 13 Desember 2026",
       "is_past": true,
       "venue": "Halaman Poliklinik UIN Sunan Kalijaga",
@@ -1516,7 +1516,7 @@
       "id": 4561,
       "slug": "kids-fun-family-run-2026",
       "title": "Kids Fun Family Run",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "held_at": "Minggu, 13 Desember 2026",
       "is_past": true,
       "venue": "Kids Fun Park",
@@ -1538,7 +1538,7 @@
       "id": 4355,
       "slug": "minerun-2026",
       "title": "MINERUN",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "held_at": "Minggu, 13 Desember 2026",
       "is_past": true,
       "venue": "Institut Teknologi Sumatera \"ITERA\"",
@@ -1558,7 +1558,7 @@
       "id": 4628,
       "slug": "malioboro-heritage-run-2026",
       "title": "Malioboro Heritage Run",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "held_at": "Minggu, 13 Desember 2026",
       "is_past": true,
       "venue": "DPRD DIY",
@@ -1578,7 +1578,7 @@
       "id": 3464,
       "slug": "metland-cyber-puri-run-for-series-grand-metropolitan-2026",
       "title": "Metland Cyber Puri Run For Fun Series",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "held_at": "Minggu, 13 Desember 2026",
       "is_past": true,
       "venue": "Grand Metropolitan Mall Bekasi",
@@ -1599,7 +1599,7 @@
       "id": 4526,
       "slug": "nirmala-suri-run-fest-2026",
       "title": "Nirmala Suri Run Fest",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "held_at": "Minggu, 13 Desember 2026",
       "is_past": true,
       "venue": "Rumah Sakit Nirmala Suri",
@@ -1620,7 +1620,7 @@
       "id": 4501,
       "slug": "peradi-run-2026",
       "title": "Peradi Run",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "held_at": "Minggu, 13 Desember 2026",
       "is_past": true,
       "venue": "Jembatan Siti Nurbaya",
@@ -1644,7 +1644,7 @@
       "id": 4408,
       "slug": "reny-run-for-good-2026",
       "title": "Reny Run for Good",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "held_at": "Minggu, 13 Desember 2026",
       "is_past": true,
       "venue": "Marvel City Mall",
@@ -1665,7 +1665,7 @@
       "id": 4525,
       "slug": "runvolution-5k-2026",
       "title": "Runvolution 5K",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "held_at": "Minggu, 13 Desember 2026",
       "is_past": true,
       "venue": "Gedung Olahraga (GOR) Universitas Negeri Yogyakarta",
@@ -1685,7 +1685,7 @@
       "id": 4579,
       "slug": "smagi-run-2026",
       "title": "SMAGI Run",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "held_at": "Minggu, 13 Desember 2026",
       "is_past": true,
       "venue": "TBA",
@@ -1705,7 +1705,7 @@
       "id": 3591,
       "slug": "sedulurrun-2026",
       "title": "SedulurRun",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "held_at": "Minggu, 13 Desember 2026",
       "is_past": true,
       "venue": "Parkir Timur Plaza Surabaya",
@@ -1727,7 +1727,7 @@
       "id": 3585,
       "slug": "semarang-10k-2026",
       "title": "Semarang 10K",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "held_at": "Minggu, 13 Desember 2026",
       "is_past": true,
       "venue": "Balai Kota Semarang",
@@ -1748,7 +1748,7 @@
       "id": 4054,
       "slug": "she-runs-the-world-bandung-2026",
       "title": "She Runs the World",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "held_at": "Minggu, 13 Desember 2026",
       "is_past": true,
       "venue": "Summarecon Bandung",
@@ -1768,7 +1768,7 @@
       "id": 4641,
       "slug": "sulaiman-afb-run-2026",
       "title": "Sulaiman AFB Run",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "held_at": "Minggu, 13 Desember 2026",
       "is_past": true,
       "venue": "Lanud Sulaiman",
@@ -1788,7 +1788,7 @@
       "id": 4654,
       "slug": "tokirunmen-fun-run-2026",
       "title": "Tokirunmen Fun Run",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "held_at": "Minggu, 13 Desember 2026",
       "is_past": true,
       "venue": "Tokio O! Malang",
@@ -1809,7 +1809,7 @@
       "id": 3925,
       "slug": "weekfest-fun-run-2026",
       "title": "Weekfest Fun Run",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "held_at": "Minggu, 13 Desember 2026",
       "is_past": true,
       "venue": "TBA",
@@ -1831,7 +1831,7 @@
       "id": 4652,
       "slug": "suna-run-for-charity-2026",
       "title": "SUNA: Run for Charity",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "held_at": "Jumat, 18 Desember 2026",
       "is_past": true,
       "venue": "SUNA UMY",
@@ -1853,7 +1853,7 @@
       "id": 4324,
       "slug": "borobudur-100-2026",
       "title": "Borobudur 100",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "held_at": "Sabtu, 19 Desember 2026—Minggu, 20 Desember 2026",
       "is_past": false,
       "venue": "Balkondes Ngadiharjo",
@@ -1878,7 +1878,7 @@
       "id": 4716,
       "slug": "engineering-run-2026",
       "title": "Engineering Run",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "held_at": "Sabtu, 19 Desember 2026 · 06:00",
       "is_past": false,
       "venue": "Gedung Pusat UST",
@@ -1899,7 +1899,7 @@
       "id": 4640,
       "slug": "fun-run-pasar-tumbuh-2026",
       "title": "Fun Run Pasar Tumbuh",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "held_at": "Sabtu, 19 Desember 2026",
       "is_past": false,
       "venue": "Alba Garden Ballroom",
@@ -1920,7 +1920,7 @@
       "id": 3836,
       "slug": "roof-of-tulungagung-2026",
       "title": "Roof of Tulungagung",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "held_at": "Sabtu, 19 Desember 2026—Minggu, 20 Desember 2026",
       "is_past": false,
       "venue": "Candi Dadi",
@@ -1944,7 +1944,7 @@
       "id": 4699,
       "slug": "skaduta-running-2026",
       "title": "SKADUTA Running",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "held_at": "Sabtu, 19 Desember 2026",
       "is_past": false,
       "venue": "SMKN 2 Yogyakarta",
@@ -1968,7 +1968,7 @@
       "id": 4523,
       "slug": "tribuana-fest-run-2026",
       "title": "Tribuana Fest Run",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "held_at": "Sabtu, 19 Desember 2026",
       "is_past": false,
       "venue": "Taman Bahari Mojopahit",
@@ -1992,7 +1992,7 @@
       "id": 4404,
       "slug": "bela-negara-fun-run-2026",
       "title": "Bela Negara Fun Run",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "held_at": "Minggu, 20 Desember 2026",
       "is_past": false,
       "venue": "Gedung Joang 45 Padang",
@@ -2013,7 +2013,7 @@
       "id": 4634,
       "slug": "bubbleparty-fun-run-2026",
       "title": "Bubbleparty Fun Run",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "held_at": "Minggu, 20 Desember 2026 · 06:00",
       "is_past": false,
       "venue": "TBA",
@@ -2034,7 +2034,7 @@
       "id": 4567,
       "slug": "cileungsi-bubble-fun-run-2-2026",
       "title": "Cileungsi Bubble Fun Run",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "held_at": "Minggu, 20 Desember 2026",
       "is_past": false,
       "venue": "Water Kingdom Mekarsari",
@@ -2055,7 +2055,7 @@
       "id": 4686,
       "slug": "demak-fun-run-2026",
       "title": "Demak Fun Run",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "held_at": "Minggu, 20 Desember 2026",
       "is_past": false,
       "venue": "Alun Alun Demak",
@@ -2077,7 +2077,7 @@
       "id": 4703,
       "slug": "elefuntastic-fun-run-2026",
       "title": "Elefuntastic Fun Run",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "held_at": "Minggu, 20 Desember 2026 · 06:00",
       "is_past": false,
       "venue": "Jogja Bay by Waterboom Jogja",
@@ -2098,7 +2098,7 @@
       "id": 4669,
       "slug": "fun-run-fakultas-farmasi-usb-2026",
       "title": "Fun Run Fakultas Farmasi USB",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "held_at": "Minggu, 20 Desember 2026 · 06:30",
       "is_past": false,
       "venue": "Universitas Setia Budi",
@@ -2119,7 +2119,7 @@
       "id": 4698,
       "slug": "fun-run-pharmacy-usb-2026",
       "title": "Fun Run Pharmacy USB",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "held_at": "Minggu, 20 Desember 2026",
       "is_past": false,
       "venue": "Universitas Setia Budi",
@@ -2140,7 +2140,7 @@
       "id": 3762,
       "slug": "fun-run-zbb-prabumulih-2026",
       "title": "Fun Run ZBB Prabumulih",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "held_at": "Minggu, 20 Desember 2026",
       "is_past": false,
       "venue": "Taman Prabumulih",
@@ -2161,7 +2161,7 @@
       "id": 3486,
       "slug": "gunung-kawi-ridge-run-2026",
       "title": "Gunung Kawi Ridge Run",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "held_at": "Minggu, 20 Desember 2026",
       "is_past": false,
       "venue": "Gunung Kawi",
@@ -2185,7 +2185,7 @@
       "id": 4644,
       "slug": "hei-run-2026",
       "title": "HEI Run",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "held_at": "Minggu, 20 Desember 2026",
       "is_past": false,
       "venue": "Gudda Coffee",
@@ -2206,7 +2206,7 @@
       "id": 4599,
       "slug": "handayani-city-run-2026",
       "title": "Handayani City Run",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "held_at": "Minggu, 20 Desember 2026",
       "is_past": false,
       "venue": "Alun-alun Wonosari Gunungkidul",
@@ -2229,7 +2229,7 @@
       "id": 4422,
       "slug": "heroic-run-2026",
       "title": "Heroic Run",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "held_at": "Minggu, 20 Desember 2026",
       "is_past": false,
       "venue": "Stadion Gelora Bandung Lautan Api",
@@ -2250,7 +2250,7 @@
       "id": 4608,
       "slug": "imwe-fun-run-2026",
       "title": "IMWE Fun Run",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "held_at": "Minggu, 20 Desember 2026",
       "is_past": false,
       "venue": "Gedung 1 FMIPA ULM",
@@ -2271,7 +2271,7 @@
       "id": 4423,
       "slug": "isekai-run-vol4-2026",
       "title": "Isekai Run Vol.4",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "held_at": "Minggu, 20 Desember 2026",
       "is_past": false,
       "venue": "Lagoon of Ancol Beach",
@@ -2292,7 +2292,7 @@
       "id": 4141,
       "slug": "jember-trail-run-2026",
       "title": "Jember Trail Run",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "held_at": "Minggu, 20 Desember 2026",
       "is_past": false,
       "venue": "TBA",
@@ -2312,7 +2312,7 @@
       "id": 4651,
       "slug": "kaliurang-attack-2026",
       "title": "Kaliurang Attack",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "held_at": "Minggu, 20 Desember 2026",
       "is_past": false,
       "venue": "Apotek Kentungan",
@@ -2333,7 +2333,7 @@
       "id": 4269,
       "slug": "kebumen-half-marathon-2026",
       "title": "Kebumen Half Marathon",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "held_at": "Minggu, 20 Desember 2026",
       "is_past": false,
       "venue": "Alun-alun Pancasila Kebumen",
@@ -2356,7 +2356,7 @@
       "id": 4632,
       "slug": "kesamben-fest-run-on-sunday-2026",
       "title": "Kesamben Fest: Run on Sunday",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "held_at": "Minggu, 20 Desember 2026",
       "is_past": false,
       "venue": "SMK Pemuda 3 Kesamben Blitar",
@@ -2376,7 +2376,7 @@
       "id": 4329,
       "slug": "labanan-run-2026",
       "title": "Labanan Run",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "held_at": "Minggu, 20 Desember 2026",
       "is_past": false,
       "venue": "Lapangan Labanan Jaya",
@@ -2398,7 +2398,7 @@
       "id": 3883,
       "slug": "lake-toba-cross-island-run-2026",
       "title": "Lake Toba Cross Island Run",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "held_at": "Minggu, 20 Desember 2026",
       "is_past": false,
       "venue": "Parapat - Simalungun",
@@ -2421,7 +2421,7 @@
       "id": 4688,
       "slug": "larata-run-2026",
       "title": "Larata Run",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "held_at": "Minggu, 20 Desember 2026",
       "is_past": false,
       "venue": "Gedung MCC LRT Jakarta",
@@ -2444,7 +2444,7 @@
       "id": 4714,
       "slug": "merangin-run-5k-2026",
       "title": "Merangin Run 5K",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "held_at": "Minggu, 20 Desember 2026",
       "is_past": false,
       "venue": "Kantor Bupati Merangin",
@@ -2464,7 +2464,7 @@
       "id": 4645,
       "slug": "movers-on-the-run-2026",
       "title": "Movers on the Run",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "held_at": "Minggu, 20 Desember 2026",
       "is_past": false,
       "venue": "Fakultas Ekonomi dan Bisnis, Universitas Indonesia",
@@ -2487,7 +2487,7 @@
       "id": 4625,
       "slug": "new-step-run-2026",
       "title": "New Step Run",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "held_at": "Minggu, 20 Desember 2026",
       "is_past": false,
       "venue": "TBA",
@@ -2509,7 +2509,7 @@
       "id": 4738,
       "slug": "new-year-end-with-soekarno-run-2026",
       "title": "New Year End with Soekarno Run",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "held_at": "Minggu, 20 Desember 2026",
       "is_past": false,
       "venue": "Gedung Djoeang 45",
@@ -2529,7 +2529,7 @@
       "id": 4536,
       "slug": "nyaman-jiwo-beach-run-2026",
       "title": "Nyaman Jiwo Beach Run",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "held_at": "Minggu, 20 Desember 2026",
       "is_past": false,
       "venue": "Pantai Srau",
@@ -2552,7 +2552,7 @@
       "id": 4662,
       "slug": "pine-run-orchid-foret-vol-2-2026",
       "title": "Pine Run Orchid Forest",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "held_at": "Minggu, 20 Desember 2026",
       "is_past": false,
       "venue": "Orchid Forest Cikole",
@@ -2575,7 +2575,7 @@
       "id": 4648,
       "slug": "run-walk-to-new-year-2026",
       "title": "Run & Walk to New Year",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "held_at": "Minggu, 20 Desember 2026",
       "is_past": false,
       "venue": "Grand Tjokro Yogyakarta",
@@ -2596,7 +2596,7 @@
       "id": 4677,
       "slug": "run-in-rhythm-vol-7-2026",
       "title": "Run in Rhythm Vol. 7",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "held_at": "Minggu, 20 Desember 2026",
       "is_past": false,
       "venue": "Lapangan Atletika Unesa",
@@ -2617,7 +2617,7 @@
       "id": 4623,
       "slug": "smanser-run-vol-2-2026",
       "title": "SMANSER Run Vol. 2",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "held_at": "Minggu, 20 Desember 2026 · 05:00",
       "is_past": false,
       "venue": "SMA Negeri 1 Seririt",
@@ -2638,7 +2638,7 @@
       "id": 4617,
       "slug": "sanggasanga-trail-run-2026",
       "title": "Sanggasanga Trail Run",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "held_at": "Minggu, 20 Desember 2026 · 05:00",
       "is_past": false,
       "venue": "Plataran Candi Gedong Songo",
@@ -2661,7 +2661,7 @@
       "id": 4673,
       "slug": "santa-run-2026",
       "title": "Santa Run",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "held_at": "Minggu, 20 Desember 2026",
       "is_past": false,
       "venue": "Fork Bali",
@@ -2682,7 +2682,7 @@
       "id": 4717,
       "slug": "sukamara-fun-run-2026",
       "title": "Sukamara Fun Run",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "held_at": "Minggu, 20 Desember 2026",
       "is_past": false,
       "venue": "Lapangan Permata Sukma",
@@ -2703,7 +2703,7 @@
       "id": 4554,
       "slug": "swarga-bara-trail-run-2-2026",
       "title": "Swarga Bara Trail Run 2",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "held_at": "Minggu, 20 Desember 2026",
       "is_past": false,
       "venue": "Telaga Batu Arang",
@@ -2725,7 +2725,7 @@
       "id": 4636,
       "slug": "syner6y-anniversarun-2026",
       "title": "Syner6y AnniversaRun",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "held_at": "Minggu, 20 Desember 2026",
       "is_past": false,
       "venue": "Royal Malioboro by Aston",
@@ -2746,7 +2746,7 @@
       "id": 4419,
       "slug": "tasco-run-2026",
       "title": "TASCO Run",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "held_at": "Minggu, 20 Desember 2026",
       "is_past": false,
       "venue": "TBA",
@@ -2767,7 +2767,7 @@
       "id": 4250,
       "slug": "tmd-run-2026",
       "title": "TMD Run",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "held_at": "Minggu, 20 Desember 2026 · 05:00—09:00",
       "is_past": false,
       "venue": "Lapangan Niti Mandala Renon",
@@ -2789,7 +2789,7 @@
       "id": 4611,
       "slug": "tom-tu-berari-running-festival-2026",
       "title": "Tom Tu Berari Running Festival",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "held_at": "Minggu, 20 Desember 2026",
       "is_past": false,
       "venue": "Kemutar Telu Center",
@@ -2812,7 +2812,7 @@
       "id": 4713,
       "slug": "yogya-weleri-runners-2026",
       "title": "Yogya Weleri Runners",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "held_at": "Minggu, 20 Desember 2026 · 06:45",
       "is_past": false,
       "venue": "Yogya Weleri",
@@ -2833,7 +2833,7 @@
       "id": 4601,
       "slug": "pelarian-2026",
       "title": "peLARian",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "held_at": "Minggu, 20 Desember 2026",
       "is_past": false,
       "venue": "Pahlawan Bisnis Center",
@@ -2853,7 +2853,7 @@
       "id": 4631,
       "slug": "enforun-2026",
       "title": "ENFORUN",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "held_at": "Senin, 21 Desember 2026",
       "is_past": false,
       "venue": "Gelanggang Inovasi dan Kreativitas UGM (GIK UGM)",
@@ -2895,7 +2895,7 @@
       "id": 3733,
       "slug": "buah-batu-equals-run-2026",
       "title": "Buah Batu Equals Run",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "held_at": "Sabtu, 26 Desember 2026",
       "is_past": false,
       "venue": "Podomoro Park Buah Batu - Bandung",
@@ -2912,138 +2912,6 @@
       "badge": "unverified",
       "registration_url": null,
       "schedules_run_url": "https://schedules.run/event/buah-batu-equals-run-2026"
-    },
-    {
-      "id": 4705,
-      "slug": "mandalika-night-run-2026",
-      "title": "Mandalika Night Run",
-      "date": "2026-12-25",
-      "held_at": "Sabtu, 26 Desember 2026",
-      "is_past": false,
-      "venue": "Mandalika Beach Park",
-      "city": "Kabupaten Lombok Tengah",
-      "province": "Nusa Tenggara Barat",
-      "categories": [
-        "5.5K"
-      ],
-      "types": [
-        "Fun Run",
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://mandalikanightrun.com",
-      "schedules_run_url": "https://schedules.run/event/mandalika-night-run-2026"
-    },
-    {
-      "id": 4665,
-      "slug": "menyambut-embun-pagi-di-tanah-jabar-2026",
-      "title": "Menyambut Embun Pagi di Tanah Jabar",
-      "date": "2026-12-25",
-      "held_at": "Sabtu, 26 Desember 2026",
-      "is_past": false,
-      "venue": "Bukit Rindu",
-      "city": "Kabupaten Subang",
-      "province": "Jawa Barat",
-      "categories": [
-        "5K"
-      ],
-      "types": [
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://menyambutembunpagi.com",
-      "schedules_run_url": "https://schedules.run/event/menyambut-embun-pagi-di-tanah-jabar-2026"
-    },
-    {
-      "id": 4718,
-      "slug": "syihab-fest-19th-running-2026",
-      "title": "Syihab Fest 19th Running",
-      "date": "2026-12-25",
-      "held_at": "Sabtu, 26 Desember 2026",
-      "is_past": false,
-      "venue": "Syihab Store",
-      "city": "Kota Banjarbaru",
-      "province": "Kalimantan Selatan",
-      "categories": [
-        "5K"
-      ],
-      "types": [
-        "Race",
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://bit.ly/SYIHABFEST19THRUNNING5K?r=qr",
-      "schedules_run_url": "https://schedules.run/event/syihab-fest-19th-running-2026"
-    },
-    {
-      "id": 4517,
-      "slug": "toraja-kibaid-fun-run-2026",
-      "title": "Toraja Kibaid Fun Run",
-      "date": "2026-12-25",
-      "held_at": "Sabtu, 26 Desember 2026",
-      "is_past": false,
-      "venue": "Plaza Kolam Makale",
-      "city": "Kabupaten Tana Toraja",
-      "province": "Sulawesi Selatan",
-      "categories": [
-        "5K"
-      ],
-      "types": [
-        "Fun Run",
-        "Road Run",
-        "Race"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://torajakibaidfunrun.com",
-      "schedules_run_url": "https://schedules.run/event/toraja-kibaid-fun-run-2026"
-    },
-    {
-      "id": 4630,
-      "slug": "wirokerten-trace-fun-trail-run-2026",
-      "title": "Wirokerten Trace Fun Trail Run",
-      "date": "2026-12-25",
-      "held_at": "Sabtu, 26 Desember 2026",
-      "is_past": false,
-      "venue": "Kawasan Timur Kampung Glondong",
-      "city": "Kabupaten Bantul",
-      "province": "Daerah Istimewa Yogyakarta",
-      "categories": [
-        "5K"
-      ],
-      "types": [
-        "Trail Run",
-        "Fun Run"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://festival365immg.netlify.app/daftar-trace/",
-      "schedules_run_url": "https://schedules.run/event/wirokerten-trace-fun-trail-run-2026"
-    },
-    {
-      "id": 4461,
-      "slug": "edu-run-ride-2026",
-      "title": "Edu Run & Ride",
-      "date": "2026-12-26",
-      "held_at": "Minggu, 27 Desember 2026",
-      "is_past": false,
-      "venue": "TBA",
-      "city": null,
-      "province": null,
-      "categories": [
-        "10.5K",
-        "21K",
-        "30K",
-        "42K",
-        "60K",
-        "120K"
-      ],
-      "types": [
-        "Road Run",
-        "Relay Run",
-        "Multiple Run"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://venti.id/event/edurun&ride2027",
-      "schedules_run_url": "https://schedules.run/event/edu-run-ride-2026"
     },
     {
       "id": 4559,
@@ -3068,10 +2936,142 @@
       "schedules_run_url": "https://schedules.run/event/family-sunset-walk-run-2026"
     },
     {
+      "id": 4705,
+      "slug": "mandalika-night-run-2026",
+      "title": "Mandalika Night Run",
+      "date": "2026-12-26",
+      "held_at": "Sabtu, 26 Desember 2026",
+      "is_past": false,
+      "venue": "Mandalika Beach Park",
+      "city": "Kabupaten Lombok Tengah",
+      "province": "Nusa Tenggara Barat",
+      "categories": [
+        "5.5K"
+      ],
+      "types": [
+        "Fun Run",
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://mandalikanightrun.com",
+      "schedules_run_url": "https://schedules.run/event/mandalika-night-run-2026"
+    },
+    {
+      "id": 4665,
+      "slug": "menyambut-embun-pagi-di-tanah-jabar-2026",
+      "title": "Menyambut Embun Pagi di Tanah Jabar",
+      "date": "2026-12-26",
+      "held_at": "Sabtu, 26 Desember 2026",
+      "is_past": false,
+      "venue": "Bukit Rindu",
+      "city": "Kabupaten Subang",
+      "province": "Jawa Barat",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://menyambutembunpagi.com",
+      "schedules_run_url": "https://schedules.run/event/menyambut-embun-pagi-di-tanah-jabar-2026"
+    },
+    {
+      "id": 4718,
+      "slug": "syihab-fest-19th-running-2026",
+      "title": "Syihab Fest 19th Running",
+      "date": "2026-12-26",
+      "held_at": "Sabtu, 26 Desember 2026",
+      "is_past": false,
+      "venue": "Syihab Store",
+      "city": "Kota Banjarbaru",
+      "province": "Kalimantan Selatan",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Race",
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://bit.ly/SYIHABFEST19THRUNNING5K?r=qr",
+      "schedules_run_url": "https://schedules.run/event/syihab-fest-19th-running-2026"
+    },
+    {
+      "id": 4517,
+      "slug": "toraja-kibaid-fun-run-2026",
+      "title": "Toraja Kibaid Fun Run",
+      "date": "2026-12-26",
+      "held_at": "Sabtu, 26 Desember 2026",
+      "is_past": false,
+      "venue": "Plaza Kolam Makale",
+      "city": "Kabupaten Tana Toraja",
+      "province": "Sulawesi Selatan",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Fun Run",
+        "Road Run",
+        "Race"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://torajakibaidfunrun.com",
+      "schedules_run_url": "https://schedules.run/event/toraja-kibaid-fun-run-2026"
+    },
+    {
+      "id": 4630,
+      "slug": "wirokerten-trace-fun-trail-run-2026",
+      "title": "Wirokerten Trace Fun Trail Run",
+      "date": "2026-12-26",
+      "held_at": "Sabtu, 26 Desember 2026",
+      "is_past": false,
+      "venue": "Kawasan Timur Kampung Glondong",
+      "city": "Kabupaten Bantul",
+      "province": "Daerah Istimewa Yogyakarta",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Trail Run",
+        "Fun Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://festival365immg.netlify.app/daftar-trace/",
+      "schedules_run_url": "https://schedules.run/event/wirokerten-trace-fun-trail-run-2026"
+    },
+    {
+      "id": 4461,
+      "slug": "edu-run-ride-2026",
+      "title": "Edu Run & Ride",
+      "date": "2026-12-27",
+      "held_at": "Minggu, 27 Desember 2026",
+      "is_past": false,
+      "venue": "TBA",
+      "city": null,
+      "province": null,
+      "categories": [
+        "10.5K",
+        "21K",
+        "30K",
+        "42K",
+        "60K",
+        "120K"
+      ],
+      "types": [
+        "Road Run",
+        "Relay Run",
+        "Multiple Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://venti.id/event/edurun&ride2027",
+      "schedules_run_url": "https://schedules.run/event/edu-run-ride-2026"
+    },
+    {
       "id": 3978,
       "slug": "fun-run-zbb-empat-lawang-2026",
       "title": "Fun Run ZBB Empat Lawang",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "held_at": "Minggu, 27 Desember 2026",
       "is_past": false,
       "venue": "Lapangan Parkir Gedung Serbaguna Pemkab Empat Lawang",
@@ -3093,7 +3093,7 @@
       "id": 3763,
       "slug": "fun-run-zbb-pagaralam-2026",
       "title": "Fun Run ZBB Pagaralam",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "held_at": "Minggu, 27 Desember 2026",
       "is_past": false,
       "venue": "Lapangan Merdeka Pagaralam",
@@ -3114,7 +3114,7 @@
       "id": 4715,
       "slug": "kahf-creative-taste-fun-run-2026",
       "title": "KAHF Creative & Taste Fun Run",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "held_at": "Minggu, 27 Desember 2026",
       "is_past": false,
       "venue": "House of Hagia",
@@ -3135,7 +3135,7 @@
       "id": 4415,
       "slug": "magnolia-running-festival-2026",
       "title": "Magnolia Running Festival",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "held_at": "Minggu, 27 Desember 2026",
       "is_past": false,
       "venue": "Magnolia Coffee & Space",
@@ -3159,7 +3159,7 @@
       "id": 4667,
       "slug": "medhioenae-fun-run-2026",
       "title": "Medhioen.Ae Fun Run",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "held_at": "Minggu, 27 Desember 2026",
       "is_past": false,
       "venue": "Pahlawan Business Center",
@@ -3180,7 +3180,7 @@
       "id": 4690,
       "slug": "pandawa-run-2026",
       "title": "Pandawa Run",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "held_at": "Minggu, 27 Desember 2026",
       "is_past": false,
       "venue": "Pandawa Beach",
@@ -3201,7 +3201,7 @@
       "id": 4719,
       "slug": "pasuruan-color-run-2026",
       "title": "Pasuruan Color Run",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "held_at": "Minggu, 27 Desember 2026 · 06:00",
       "is_past": false,
       "venue": "Waterpark Tamandayu",
@@ -3222,7 +3222,7 @@
       "id": 4522,
       "slug": "run-4-palestina-2026",
       "title": "Run 4 Palestina",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "held_at": "Minggu, 27 Desember 2026",
       "is_past": false,
       "venue": "Lapangan Desa Blaran",
@@ -3243,7 +3243,7 @@
       "id": 4042,
       "slug": "waterun-2026",
       "title": "WATERUN",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "held_at": "Minggu, 27 Desember 2026",
       "is_past": false,
       "venue": "Danau Cimpago",
@@ -3264,7 +3264,7 @@
       "id": 4678,
       "slug": "wendit-fun-run-2026",
       "title": "Wendit Fun Run",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "held_at": "Minggu, 27 Desember 2026",
       "is_past": false,
       "venue": "Taman Wisata Air Wendit",
@@ -3286,7 +3286,7 @@
       "id": 4700,
       "slug": "fun-run-zbb-prabumulih-2027",
       "title": "Fun Run ZBB Prabumulih",
-      "date": "2027-01-02",
+      "date": "2027-01-03",
       "held_at": "Minggu, 03 Januari 2027",
       "is_past": false,
       "venue": "TBA",
@@ -3308,7 +3308,7 @@
       "id": 4647,
       "slug": "fun-walk-aksi-sehat-rsud-prambanan-ke-17-2027",
       "title": "Fun Walk Aksi Sehat RSUD Prambanan Ke-17",
-      "date": "2027-01-02",
+      "date": "2027-01-03",
       "held_at": "Minggu, 03 Januari 2027",
       "is_past": false,
       "venue": "Lapangan Sumberharjo",
@@ -3329,7 +3329,7 @@
       "id": 4707,
       "slug": "mothers-day-run-vol2-2027",
       "title": "Mother's Day Run Vol.2",
-      "date": "2027-01-02",
+      "date": "2027-01-03",
       "held_at": "Minggu, 03 Januari 2027 · 05:30",
       "is_past": false,
       "venue": "Plataran Ndoro",
@@ -3349,7 +3349,7 @@
       "id": 4019,
       "slug": "nlc-borobudur-10k-2027",
       "title": "NLC Borobudur 10K",
-      "date": "2027-01-02",
+      "date": "2027-01-03",
       "held_at": "Minggu, 03 Januari 2027",
       "is_past": false,
       "venue": "Gerbang Gajah Borobudur",
@@ -3373,7 +3373,7 @@
       "id": 4697,
       "slug": "new-year-fun-run-balikpapan-2027",
       "title": "New Year Fun Run",
-      "date": "2027-01-02",
+      "date": "2027-01-03",
       "held_at": "Minggu, 03 Januari 2027",
       "is_past": false,
       "venue": "GajahMada Supermarket & Department Store",
@@ -3394,7 +3394,7 @@
       "id": 4543,
       "slug": "sanggorun-forest-edition-2027",
       "title": "Sanggorun Forest Edition",
-      "date": "2027-01-02",
+      "date": "2027-01-03",
       "held_at": "Minggu, 03 Januari 2027",
       "is_past": false,
       "venue": "SMK Adi Sanggoro",
@@ -3415,7 +3415,7 @@
       "id": 4689,
       "slug": "saga-fun-run-2027",
       "title": "Saga Fun Run",
-      "date": "2027-01-08",
+      "date": "2027-01-09",
       "held_at": "Sabtu, 09 Januari 2027",
       "is_past": false,
       "venue": "Saga Ahmad Yani",
@@ -3437,7 +3437,7 @@
       "id": 4708,
       "slug": "baitul-makmur-fun-run-2027",
       "title": "Baitul Makmur Fun Run",
-      "date": "2027-01-09",
+      "date": "2027-01-10",
       "held_at": "Minggu, 10 Januari 2027",
       "is_past": false,
       "venue": "Masjid Baitul Makmur",
@@ -3458,7 +3458,7 @@
       "id": 4605,
       "slug": "bali-10k-2027",
       "title": "Bali 10K",
-      "date": "2027-01-09",
+      "date": "2027-01-10",
       "held_at": "Minggu, 10 Januari 2027",
       "is_past": false,
       "venue": "Alun Alun Kota Bangli",
@@ -3480,7 +3480,7 @@
       "id": 4626,
       "slug": "hipmi-gresik-run-fest-2027",
       "title": "HIPMI Gresik Run Fest",
-      "date": "2027-01-09",
+      "date": "2027-01-10",
       "held_at": "Minggu, 10 Januari 2027",
       "is_past": false,
       "venue": "Bandar Grisse",
@@ -3501,7 +3501,7 @@
       "id": 4671,
       "slug": "jims-honey-run-to-happiness-2027",
       "title": "Jims Honey Run to Happiness",
-      "date": "2027-01-09",
+      "date": "2027-01-10",
       "held_at": "Minggu, 10 Januari 2027 · 05:00",
       "is_past": false,
       "venue": "Kota Kertabumi",
@@ -3522,7 +3522,7 @@
       "id": 4658,
       "slug": "lari-bersama-superskin-2027",
       "title": "Lari Bersama Superskin",
-      "date": "2027-01-09",
+      "date": "2027-01-10",
       "held_at": "Minggu, 10 Januari 2027",
       "is_past": false,
       "venue": "Superskin Kendal",
@@ -3543,7 +3543,7 @@
       "id": 4701,
       "slug": "lavender-run-2027",
       "title": "Lavender Run",
-      "date": "2027-01-09",
+      "date": "2027-01-10",
       "held_at": "Minggu, 10 Januari 2027 · 06:00",
       "is_past": false,
       "venue": "Nur Corner S28",
@@ -3566,7 +3566,7 @@
       "id": 4663,
       "slug": "munasska-fun-run-5k-2027",
       "title": "MUNASSKA Fun Run 5K",
-      "date": "2027-01-09",
+      "date": "2027-01-10",
       "held_at": "Minggu, 10 Januari 2027",
       "is_past": false,
       "venue": "Edupark Edutorium UMS",
@@ -3587,7 +3587,7 @@
       "id": 4659,
       "slug": "new-year-fun-run-2027",
       "title": "New Year Fun Run",
-      "date": "2027-01-09",
+      "date": "2027-01-10",
       "held_at": "Minggu, 10 Januari 2027",
       "is_past": false,
       "venue": "Maluku City Mall",
@@ -3609,7 +3609,7 @@
       "id": 4733,
       "slug": "rajab-fun-run-5k-2027",
       "title": "Rajab Fun Run 5K",
-      "date": "2027-01-09",
+      "date": "2027-01-10",
       "held_at": "Minggu, 10 Januari 2027",
       "is_past": false,
       "venue": "Auditorium Yayasan Miftahul Huda",
@@ -3631,7 +3631,7 @@
       "id": 4564,
       "slug": "royal-fun-run-trawas-2027",
       "title": "Royal Fun Run Trawas",
-      "date": "2027-01-09",
+      "date": "2027-01-10",
       "held_at": "Minggu, 10 Januari 2027",
       "is_past": false,
       "venue": "Royal Hotel & Villa Trawas",
@@ -3652,7 +3652,7 @@
       "id": 4627,
       "slug": "slow-jogging-indonesia-2027",
       "title": "Slow Jogging Indonesia",
-      "date": "2027-01-09",
+      "date": "2027-01-10",
       "held_at": "Minggu, 10 Januari 2027 · 05:30",
       "is_past": false,
       "venue": "Gadjah Mada University Club (UC) Hotel UGM",
@@ -3672,7 +3672,7 @@
       "id": 4704,
       "slug": "sunvoria-fun-run-60-2027",
       "title": "Sunvoria Fun Run 60",
-      "date": "2027-01-09",
+      "date": "2027-01-10",
       "held_at": "Minggu, 10 Januari 2027",
       "is_past": false,
       "venue": "SMK Negeri 1 Kebumen",
@@ -3693,7 +3693,7 @@
       "id": 4595,
       "slug": "terrablue-run-2027",
       "title": "Terrablue Run",
-      "date": "2027-01-09",
+      "date": "2027-01-10",
       "held_at": "Minggu, 10 Januari 2027",
       "is_past": false,
       "venue": "Universitas Indonesia",
@@ -3714,7 +3714,7 @@
       "id": 4722,
       "slug": "u-fest-7k-fun-run-2027",
       "title": "U-Fest 7K Fun Run",
-      "date": "2027-01-09",
+      "date": "2027-01-10",
       "held_at": "Minggu, 10 Januari 2027",
       "is_past": false,
       "venue": "Universitas Muhammadiyah A.R. Fachruddin",
@@ -3735,7 +3735,7 @@
       "id": 4728,
       "slug": "viva-run-2027",
       "title": "Viva Run",
-      "date": "2027-01-09",
+      "date": "2027-01-10",
       "held_at": "Minggu, 10 Januari 2027",
       "is_past": false,
       "venue": "Parkir Timur Plaza Surabaya",
@@ -3756,7 +3756,7 @@
       "id": 4337,
       "slug": "yogyakarta-city-10k-race-2027",
       "title": "Yogyakarta City 10K Race",
-      "date": "2027-01-09",
+      "date": "2027-01-10",
       "held_at": "Minggu, 10 Januari 2027",
       "is_past": false,
       "venue": "Kantor Gubernur Daerah Istimewa Yogyakarta",
@@ -3777,7 +3777,7 @@
       "id": 3490,
       "slug": "banka-run-fest-2027",
       "title": "Banka Run Fest",
-      "date": "2027-01-16",
+      "date": "2027-01-17",
       "held_at": "Minggu, 17 Januari 2027",
       "is_past": false,
       "venue": "TBA",
@@ -3802,7 +3802,7 @@
       "id": 3447,
       "slug": "ciletuh-geopark-run-2027",
       "title": "Ciletuh Geopark Run",
-      "date": "2027-01-16",
+      "date": "2027-01-17",
       "held_at": "Minggu, 17 Januari 2027",
       "is_past": false,
       "venue": "TBA",
@@ -3825,7 +3825,7 @@
       "id": 4619,
       "slug": "deepublish-fun-run-2027",
       "title": "Deepublish Fun Run",
-      "date": "2027-01-16",
+      "date": "2027-01-17",
       "held_at": "Minggu, 17 Januari 2027",
       "is_past": false,
       "venue": "Kaktus Coffee Place",
@@ -3846,7 +3846,7 @@
       "id": 3851,
       "slug": "gajah-run-2027",
       "title": "Gajah Run",
-      "date": "2027-01-16",
+      "date": "2027-01-17",
       "held_at": "Minggu, 17 Januari 2027",
       "is_past": false,
       "venue": "Universitas Ciputra",
@@ -3869,7 +3869,7 @@
       "id": 4520,
       "slug": "gardena-celebrace-2027",
       "title": "Gardena Celebrace",
-      "date": "2027-01-16",
+      "date": "2027-01-17",
       "held_at": "Minggu, 17 Januari 2027",
       "is_past": false,
       "venue": "Gardena Department Store & Supermarket",
@@ -3892,7 +3892,7 @@
       "id": 3909,
       "slug": "hokibank-run-2027",
       "title": "HOKIbank Run",
-      "date": "2027-01-16",
+      "date": "2027-01-17",
       "held_at": "Minggu, 17 Januari 2027",
       "is_past": false,
       "venue": "Kawasan BMTH - Pelabuhan Benoa",
@@ -3914,7 +3914,7 @@
       "id": 4710,
       "slug": "idi-runfest-ponorogo-2027",
       "title": "IDI Runfest",
-      "date": "2027-01-16",
+      "date": "2027-01-17",
       "held_at": "Minggu, 17 Januari 2027",
       "is_past": false,
       "venue": "Alun-Alun Utara",
@@ -3935,7 +3935,7 @@
       "id": 4664,
       "slug": "ika-unsri-eco-fun-run-2027",
       "title": "IKA UNSRI Eco Fun Run",
-      "date": "2027-01-16",
+      "date": "2027-01-17",
       "held_at": "Minggu, 17 Januari 2027",
       "is_past": false,
       "venue": "Kampus Universitas Sriwijaya",
@@ -3958,7 +3958,7 @@
       "id": 4602,
       "slug": "indonesia-women-half-marathon-2027",
       "title": "Indonesia Women Half Marathon",
-      "date": "2027-01-16",
+      "date": "2027-01-17",
       "held_at": "Minggu, 17 Januari 2027",
       "is_past": false,
       "venue": "Komplek Gelora Bung Karno",
@@ -3979,7 +3979,7 @@
       "id": 4666,
       "slug": "khm-run-2027",
       "title": "KHM Run",
-      "date": "2027-01-16",
+      "date": "2027-01-17",
       "held_at": "Minggu, 17 Januari 2027",
       "is_past": false,
       "venue": "Selokambang",
@@ -4001,7 +4001,7 @@
       "id": 4041,
       "slug": "lintas-sentul-2027",
       "title": "Lintas Sentul",
-      "date": "2027-01-16",
+      "date": "2027-01-17",
       "held_at": "Minggu, 17 Januari 2027",
       "is_past": false,
       "venue": "Sentul",
@@ -4025,7 +4025,7 @@
       "id": 4656,
       "slug": "smanda-expo-and-competition-5k-fun-run-2027",
       "title": "SMANDA Expo and Competition 5K Fun Run",
-      "date": "2027-01-16",
+      "date": "2027-01-17",
       "held_at": "Minggu, 17 Januari 2027",
       "is_past": false,
       "venue": "SMA Negeri 2 Brebes",
@@ -4047,7 +4047,7 @@
       "id": 4691,
       "slug": "savero-fun-run-2027",
       "title": "Savero Fun Run",
-      "date": "2027-01-16",
+      "date": "2027-01-17",
       "held_at": "Minggu, 17 Januari 2027",
       "is_past": false,
       "venue": "CFD Margonda",
@@ -4068,7 +4068,7 @@
       "id": 4592,
       "slug": "sprin-run-2027",
       "title": "Sprin Run",
-      "date": "2027-01-16",
+      "date": "2027-01-17",
       "held_at": "Minggu, 17 Januari 2027",
       "is_past": false,
       "venue": "Kantor Gubernur Jawa Tengah",
@@ -4090,7 +4090,7 @@
       "id": 4655,
       "slug": "unda-runiversity-2027",
       "title": "UNDA RUNiversity",
-      "date": "2027-01-16",
+      "date": "2027-01-17",
       "held_at": "Minggu, 17 Januari 2027",
       "is_past": false,
       "venue": "UNDA University",
@@ -4110,7 +4110,7 @@
       "id": 4472,
       "slug": "unicare-circle-sunrise-run-2027",
       "title": "Unicare Circle Sunrise Run",
-      "date": "2027-01-16",
+      "date": "2027-01-17",
       "held_at": "Minggu, 17 Januari 2027",
       "is_past": false,
       "venue": "Pantai Mertasari",
@@ -4131,7 +4131,7 @@
       "id": 4729,
       "slug": "wonogiri-healthy-run-2027",
       "title": "Wonogiri Healthy Run",
-      "date": "2027-01-16",
+      "date": "2027-01-17",
       "held_at": "Minggu, 17 Januari 2027",
       "is_past": false,
       "venue": "Stadion Pringgondani",
@@ -4153,7 +4153,7 @@
       "id": 4452,
       "slug": "elbe-run-2027",
       "title": "eLBe Run",
-      "date": "2027-01-16",
+      "date": "2027-01-17",
       "held_at": "Minggu, 17 Januari 2027",
       "is_past": false,
       "venue": "Laksana Baru Swalayan",
@@ -4175,7 +4175,7 @@
       "id": 4693,
       "slug": "chernival-unity-run-2027",
       "title": "Chernival Unity Run",
-      "date": "2027-01-22",
+      "date": "2027-01-23",
       "held_at": "Sabtu, 23 Januari 2027",
       "is_past": false,
       "venue": "Balai Pemuda",
@@ -4196,7 +4196,7 @@
       "id": 4588,
       "slug": "maarif-healthy-fest-vol-2-2027",
       "title": "Maarif Healthy Fest Vol. 2",
-      "date": "2027-01-22",
+      "date": "2027-01-23",
       "held_at": "Sabtu, 23 Januari 2027",
       "is_past": false,
       "venue": "PP Nurul Ulum Kota Blitar",
@@ -4212,159 +4212,6 @@
       "badge": "unverified",
       "registration_url": "https://forms.gle/3NK7irsiLpBw45Qt6",
       "schedules_run_url": "https://schedules.run/event/maarif-healthy-fest-vol-2-2027"
-    },
-    {
-      "id": 3694,
-      "slug": "arutmin-borneo-run-2026",
-      "title": "Arutmin Borneo Run",
-      "date": "2027-01-23",
-      "held_at": "Minggu, 24 Januari 2027",
-      "is_past": false,
-      "venue": "TBA",
-      "city": "Kota Banjarbaru",
-      "province": "Kalimantan Selatan",
-      "categories": [
-        "5K",
-        "10K",
-        "21K"
-      ],
-      "types": [
-        "Race",
-        "Road Run"
-      ],
-      "badge": "verified",
-      "registration_url": "https://arutminborneorun.com",
-      "schedules_run_url": "https://schedules.run/event/arutmin-borneo-run-2026"
-    },
-    {
-      "id": 4064,
-      "slug": "emba-jetbus-run-malang-10k-2027",
-      "title": "EMBA JETBUS Run Malang 10K",
-      "date": "2027-01-23",
-      "held_at": "Minggu, 24 Januari 2027",
-      "is_past": false,
-      "venue": "TBA",
-      "city": "Kota Malang",
-      "province": "Jawa Timur",
-      "categories": [
-        "5K",
-        "10K"
-      ],
-      "types": [
-        "Road Run",
-        "Race"
-      ],
-      "badge": "verified",
-      "registration_url": "https://malangrun10k.com",
-      "schedules_run_url": "https://schedules.run/event/emba-jetbus-run-malang-10k-2027"
-    },
-    {
-      "id": 4732,
-      "slug": "high-school-run-klaten-2027",
-      "title": "High School Run Klaten",
-      "date": "2027-01-23",
-      "held_at": "Minggu, 24 Januari 2027",
-      "is_past": false,
-      "venue": "Alun-Alun Klaten",
-      "city": "Kota Klaten",
-      "province": "Jawa Tengah",
-      "categories": [
-        "3K",
-        "5K"
-      ],
-      "types": [
-        "Fun Run",
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://tiketku.id/event/high-school-run-2027-klaten-2026-9eb6",
-      "schedules_run_url": "https://schedules.run/event/high-school-run-klaten-2027"
-    },
-    {
-      "id": 4696,
-      "slug": "industrial-run-fest-2027",
-      "title": "Industrial Run Fest",
-      "date": "2027-01-23",
-      "held_at": "Minggu, 24 Januari 2027",
-      "is_past": false,
-      "venue": "MM2100 Event Plaza",
-      "city": "Kabupaten Bekasi",
-      "province": "Jawa Barat",
-      "categories": [
-        "5K",
-        "10K"
-      ],
-      "types": [
-        "Race",
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://gemakreatif.myr.id/pl/industrial-run-fest-2027",
-      "schedules_run_url": "https://schedules.run/event/industrial-run-fest-2027"
-    },
-    {
-      "id": 4622,
-      "slug": "luwes-fun-run-boyolali-2027",
-      "title": "Luwes Fun Run",
-      "date": "2027-01-23",
-      "held_at": "Minggu, 24 Januari 2027",
-      "is_past": false,
-      "venue": "Luwes Winong",
-      "city": "Kabupaten Boyolali",
-      "province": "Jawa Tengah",
-      "categories": [
-        "6.3K"
-      ],
-      "types": [
-        "Fun Run",
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://daftarlari.com/luwesfunrun2027",
-      "schedules_run_url": "https://schedules.run/event/luwes-fun-run-boyolali-2027"
-    },
-    {
-      "id": 4692,
-      "slug": "mr-diy-run-yogyakarta-2027",
-      "title": "MR.D.I.Y Run",
-      "date": "2027-01-23",
-      "held_at": "Minggu, 24 Januari 2027",
-      "is_past": false,
-      "venue": "Candi Prambanan",
-      "city": "Kabupaten Sleman",
-      "province": "Daerah Istimewa Yogyakarta",
-      "categories": [
-        "5K",
-        "10K",
-        "21K"
-      ],
-      "types": [
-        "Road Run"
-      ],
-      "badge": "verified",
-      "registration_url": "https://beyondrun.com/leaderboards?event=MR.D.I.Y.RUN2027-YOGYAKARTA",
-      "schedules_run_url": "https://schedules.run/event/mr-diy-run-yogyakarta-2027"
-    },
-    {
-      "id": 4633,
-      "slug": "maju-run-2027",
-      "title": "Maju Run",
-      "date": "2027-01-23",
-      "held_at": "Minggu, 24 Januari 2027",
-      "is_past": false,
-      "venue": "Alun-Alun Kota Madiun",
-      "city": "Kota Madiun",
-      "province": "Jawa Timur",
-      "categories": [
-        "5K",
-        "10K"
-      ],
-      "types": [
-        "Road Run"
-      ],
-      "badge": "unverified",
-      "registration_url": "https://sobatmaju.majuhardware.id",
-      "schedules_run_url": "https://schedules.run/event/maju-run-2027"
     },
     {
       "id": 4725,
@@ -4387,10 +4234,163 @@
       "schedules_run_url": "https://schedules.run/event/night-beat-run-kediri-2027"
     },
     {
+      "id": 3694,
+      "slug": "arutmin-borneo-run-2026",
+      "title": "Arutmin Borneo Run",
+      "date": "2027-01-24",
+      "held_at": "Minggu, 24 Januari 2027",
+      "is_past": false,
+      "venue": "TBA",
+      "city": "Kota Banjarbaru",
+      "province": "Kalimantan Selatan",
+      "categories": [
+        "5K",
+        "10K",
+        "21K"
+      ],
+      "types": [
+        "Race",
+        "Road Run"
+      ],
+      "badge": "verified",
+      "registration_url": "https://arutminborneorun.com",
+      "schedules_run_url": "https://schedules.run/event/arutmin-borneo-run-2026"
+    },
+    {
+      "id": 4064,
+      "slug": "emba-jetbus-run-malang-10k-2027",
+      "title": "EMBA JETBUS Run Malang 10K",
+      "date": "2027-01-24",
+      "held_at": "Minggu, 24 Januari 2027",
+      "is_past": false,
+      "venue": "TBA",
+      "city": "Kota Malang",
+      "province": "Jawa Timur",
+      "categories": [
+        "5K",
+        "10K"
+      ],
+      "types": [
+        "Road Run",
+        "Race"
+      ],
+      "badge": "verified",
+      "registration_url": "https://malangrun10k.com",
+      "schedules_run_url": "https://schedules.run/event/emba-jetbus-run-malang-10k-2027"
+    },
+    {
+      "id": 4732,
+      "slug": "high-school-run-klaten-2027",
+      "title": "High School Run Klaten",
+      "date": "2027-01-24",
+      "held_at": "Minggu, 24 Januari 2027",
+      "is_past": false,
+      "venue": "Alun-Alun Klaten",
+      "city": "Kota Klaten",
+      "province": "Jawa Tengah",
+      "categories": [
+        "3K",
+        "5K"
+      ],
+      "types": [
+        "Fun Run",
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://tiketku.id/event/high-school-run-2027-klaten-2026-9eb6",
+      "schedules_run_url": "https://schedules.run/event/high-school-run-klaten-2027"
+    },
+    {
+      "id": 4696,
+      "slug": "industrial-run-fest-2027",
+      "title": "Industrial Run Fest",
+      "date": "2027-01-24",
+      "held_at": "Minggu, 24 Januari 2027",
+      "is_past": false,
+      "venue": "MM2100 Event Plaza",
+      "city": "Kabupaten Bekasi",
+      "province": "Jawa Barat",
+      "categories": [
+        "5K",
+        "10K"
+      ],
+      "types": [
+        "Race",
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://gemakreatif.myr.id/pl/industrial-run-fest-2027",
+      "schedules_run_url": "https://schedules.run/event/industrial-run-fest-2027"
+    },
+    {
+      "id": 4622,
+      "slug": "luwes-fun-run-boyolali-2027",
+      "title": "Luwes Fun Run",
+      "date": "2027-01-24",
+      "held_at": "Minggu, 24 Januari 2027",
+      "is_past": false,
+      "venue": "Luwes Winong",
+      "city": "Kabupaten Boyolali",
+      "province": "Jawa Tengah",
+      "categories": [
+        "6.3K"
+      ],
+      "types": [
+        "Fun Run",
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://daftarlari.com/luwesfunrun2027",
+      "schedules_run_url": "https://schedules.run/event/luwes-fun-run-boyolali-2027"
+    },
+    {
+      "id": 4692,
+      "slug": "mr-diy-run-yogyakarta-2027",
+      "title": "MR.D.I.Y Run",
+      "date": "2027-01-24",
+      "held_at": "Minggu, 24 Januari 2027",
+      "is_past": false,
+      "venue": "Candi Prambanan",
+      "city": "Kabupaten Sleman",
+      "province": "Daerah Istimewa Yogyakarta",
+      "categories": [
+        "5K",
+        "10K",
+        "21K"
+      ],
+      "types": [
+        "Road Run"
+      ],
+      "badge": "verified",
+      "registration_url": "https://beyondrun.com/leaderboards?event=MR.D.I.Y.RUN2027-YOGYAKARTA",
+      "schedules_run_url": "https://schedules.run/event/mr-diy-run-yogyakarta-2027"
+    },
+    {
+      "id": 4633,
+      "slug": "maju-run-2027",
+      "title": "Maju Run",
+      "date": "2027-01-24",
+      "held_at": "Minggu, 24 Januari 2027",
+      "is_past": false,
+      "venue": "Alun-Alun Kota Madiun",
+      "city": "Kota Madiun",
+      "province": "Jawa Timur",
+      "categories": [
+        "5K",
+        "10K"
+      ],
+      "types": [
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://sobatmaju.majuhardware.id",
+      "schedules_run_url": "https://schedules.run/event/maju-run-2027"
+    },
+    {
       "id": 4519,
       "slug": "run-ocan-sport-indonesia-2027",
       "title": "Run Ocan Sport Indonesia",
-      "date": "2027-01-23",
+      "date": "2027-01-24",
       "held_at": "Minggu, 24 Januari 2027",
       "is_past": false,
       "venue": "Kantor Ocan Sport Indonesia",
@@ -4412,7 +4412,7 @@
       "id": 4694,
       "slug": "solo-raya-wellness-festival-2027",
       "title": "Solo Raya Wellness Festival",
-      "date": "2027-01-23",
+      "date": "2027-01-24",
       "held_at": "Minggu, 24 Januari 2027",
       "is_past": false,
       "venue": "De Tjolomadoe",
@@ -4433,7 +4433,7 @@
       "id": 4685,
       "slug": "sunrise-run-waduk-cengklik-2027",
       "title": "Sunrise Run Waduk Cengklik",
-      "date": "2027-01-23",
+      "date": "2027-01-24",
       "held_at": "Minggu, 24 Januari 2027",
       "is_past": false,
       "venue": "Waduk Cengklik",
@@ -4453,7 +4453,7 @@
       "id": 4684,
       "slug": "ufo-fun-run-gresik-2027",
       "title": "UFO Fun Run Gresik",
-      "date": "2027-01-23",
+      "date": "2027-01-24",
       "held_at": "Minggu, 24 Januari 2027",
       "is_past": false,
       "venue": "UFO Elektronika Store Gresik",
@@ -4474,7 +4474,7 @@
       "id": 4709,
       "slug": "5k-night-fun-run-pesta-rakyat-samarinda-2027",
       "title": "5K Night Fun Run - Pesta Rakyat Samarinda",
-      "date": "2027-01-29",
+      "date": "2027-01-30",
       "held_at": "Sabtu, 30 Januari 2027",
       "is_past": false,
       "venue": "Lapangan Parkir GOR Segiri",
@@ -4495,7 +4495,7 @@
       "id": 4549,
       "slug": "basel-run-2027",
       "title": "Basel Run",
-      "date": "2027-01-29",
+      "date": "2027-01-30",
       "held_at": "Sabtu, 30 Januari 2027",
       "is_past": false,
       "venue": "Komplek Perkantoran Basel",
@@ -4515,7 +4515,7 @@
       "id": 4712,
       "slug": "delisa-run-2027",
       "title": "Delisa Run",
-      "date": "2027-01-29",
+      "date": "2027-01-30",
       "held_at": "Sabtu, 30 Januari 2027",
       "is_past": false,
       "venue": "Alun-Alun Purwakarta",
@@ -4536,7 +4536,7 @@
       "id": 4720,
       "slug": "highland-soul-run-2027",
       "title": "Highland Soul Run",
-      "date": "2027-01-29",
+      "date": "2027-01-30",
       "held_at": "Sabtu, 30 Januari 2027",
       "is_past": false,
       "venue": "Lapang Bola Babakan Tanara",
@@ -4557,7 +4557,7 @@
       "id": 4661,
       "slug": "run-for-ramadhan-2027",
       "title": "Run for Ramadhan",
-      "date": "2027-01-29",
+      "date": "2027-01-30",
       "held_at": "Sabtu, 30 Januari 2027",
       "is_past": false,
       "venue": "Masjid Agung Sunda Kelapa",
@@ -4579,7 +4579,7 @@
       "id": 4676,
       "slug": "tahura-trail-running-race-2027",
       "title": "Tahura Trail Running Race",
-      "date": "2027-01-29",
+      "date": "2027-01-30",
       "held_at": "Sabtu, 30 Januari 2027—Minggu, 31 Januari 2027",
       "is_past": false,
       "venue": "Tahura Dago",
@@ -4604,7 +4604,7 @@
       "id": 4537,
       "slug": "ybb-6k-fun-run-2027",
       "title": "YBB 6K Fun Run",
-      "date": "2027-01-29",
+      "date": "2027-01-30",
       "held_at": "Sabtu, 30 Januari 2027",
       "is_past": false,
       "venue": "Jl. Komplek PU",
@@ -4627,7 +4627,7 @@
       "id": 4603,
       "slug": "brotoseno-run-2027",
       "title": "Brotoseno Run",
-      "date": "2027-01-30",
+      "date": "2027-01-31",
       "held_at": "Minggu, 31 Januari 2027",
       "is_past": false,
       "venue": "Alun-Alun Kabupaten Nganjuk",
@@ -4648,7 +4648,7 @@
       "id": 4437,
       "slug": "city-by-cities-series-semarang-2027",
       "title": "City by Cities Series Semarang",
-      "date": "2027-01-30",
+      "date": "2027-01-31",
       "held_at": "Minggu, 31 Januari 2027",
       "is_past": false,
       "venue": "The Olive Manor",
@@ -4669,7 +4669,7 @@
       "id": 4723,
       "slug": "color-fun-walk-2027",
       "title": "Color Fun Walk",
-      "date": "2027-01-30",
+      "date": "2027-01-31",
       "held_at": "Minggu, 31 Januari 2027",
       "is_past": false,
       "venue": "Taman Kyai Langgeng",
@@ -4689,7 +4689,7 @@
       "id": 4683,
       "slug": "depok-run-fest-2027",
       "title": "Depok Run Fest",
-      "date": "2027-01-30",
+      "date": "2027-01-31",
       "held_at": "Minggu, 31 Januari 2027",
       "is_past": false,
       "venue": "Balai Kota Depok",
@@ -4710,7 +4710,7 @@
       "id": 4735,
       "slug": "fun-run-aje-2027",
       "title": "Fun Run Aje!",
-      "date": "2027-01-30",
+      "date": "2027-01-31",
       "held_at": "Minggu, 31 Januari 2027 · 06:30",
       "is_past": false,
       "venue": "Graha Pena Jambi Ekspres",
@@ -4732,7 +4732,7 @@
       "id": 4737,
       "slug": "gass-keun-run-5k-2027",
       "title": "Gass Keun Run 5K",
-      "date": "2027-01-30",
+      "date": "2027-01-31",
       "held_at": "Minggu, 31 Januari 2027 · 05:30—09:00",
       "is_past": false,
       "venue": "Taman Jabon",
@@ -4753,7 +4753,7 @@
       "id": 4653,
       "slug": "golden-run-2027",
       "title": "Golden Run",
-      "date": "2027-01-30",
+      "date": "2027-01-31",
       "held_at": "Minggu, 31 Januari 2027",
       "is_past": false,
       "venue": "Alun-Alun Tegal",
@@ -4775,7 +4775,7 @@
       "id": 4711,
       "slug": "harmony-run-2027",
       "title": "Harmony Run",
-      "date": "2027-01-30",
+      "date": "2027-01-31",
       "held_at": "Minggu, 31 Januari 2027",
       "is_past": false,
       "venue": "Kota Tua",
@@ -4795,7 +4795,7 @@
       "id": 4568,
       "slug": "hello-run-2027",
       "title": "Hello Run",
-      "date": "2027-01-30",
+      "date": "2027-01-31",
       "held_at": "Minggu, 31 Januari 2027",
       "is_past": false,
       "venue": "Grand Wisata Bekasi",
@@ -4817,7 +4817,7 @@
       "id": 4639,
       "slug": "holistic-nature-run-2027",
       "title": "Holistic Nature Run",
-      "date": "2027-01-30",
+      "date": "2027-01-31",
       "held_at": "Minggu, 31 Januari 2027",
       "is_past": false,
       "venue": "RSU Holistic Purwakarta",
@@ -4838,7 +4838,7 @@
       "id": 4635,
       "slug": "jec-run-2027",
       "title": "JEC Run",
-      "date": "2027-01-30",
+      "date": "2027-01-31",
       "held_at": "Minggu, 31 Januari 2027",
       "is_past": false,
       "venue": "Jogja Expo Center",
@@ -4861,7 +4861,7 @@
       "id": 4646,
       "slug": "jogja-speed-ekiden-2027",
       "title": "Jogja Speed Ekiden",
-      "date": "2027-01-30",
+      "date": "2027-01-31",
       "held_at": "Minggu, 31 Januari 2027",
       "is_past": false,
       "venue": "Stadion Mandala Krida",
@@ -4884,7 +4884,7 @@
       "id": 4734,
       "slug": "kavetaria-fun-run-2027",
       "title": "Kavetaria Fun Run",
-      "date": "2027-01-30",
+      "date": "2027-01-31",
       "held_at": "Minggu, 31 Januari 2027",
       "is_past": false,
       "venue": "Alun-Alun Taman Merdeka Kota Pangkal Pinang",
@@ -4905,7 +4905,7 @@
       "id": 4721,
       "slug": "merah-putih-kota-juang-run-fun-run-2027",
       "title": "Merah Putih Kota Juang Run Fun Run",
-      "date": "2027-01-30",
+      "date": "2027-01-31",
       "held_at": "Minggu, 31 Januari 2027",
       "is_past": false,
       "venue": "Taman RTH Sangasanga",
@@ -4926,7 +4926,7 @@
       "id": 4739,
       "slug": "musi-bhayangkara-run-2027",
       "title": "Musi Bhayangkara Run",
-      "date": "2027-01-30",
+      "date": "2027-01-31",
       "held_at": "Minggu, 31 Januari 2027",
       "is_past": false,
       "venue": "Jakabaring Sport City",
@@ -4948,7 +4948,7 @@
       "id": 3314,
       "slug": "pontianak-city-run-2027",
       "title": "Pontianak City Run",
-      "date": "2027-01-30",
+      "date": "2027-01-31",
       "held_at": "Minggu, 31 Januari 2027",
       "is_past": false,
       "venue": "TBA",
@@ -4972,7 +4972,7 @@
       "id": 4524,
       "slug": "run-the-island-2027",
       "title": "Run the Island",
-      "date": "2027-01-30",
+      "date": "2027-01-31",
       "held_at": "Minggu, 31 Januari 2027",
       "is_past": false,
       "venue": "Nusa Dua",
@@ -4993,7 +4993,7 @@
       "id": 4080,
       "slug": "sincia-run-2027",
       "title": "Sincia Run",
-      "date": "2027-01-30",
+      "date": "2027-01-31",
       "held_at": "Minggu, 31 Januari 2027",
       "is_past": false,
       "venue": "Pakuwon City",
@@ -5013,7 +5013,7 @@
       "id": 4604,
       "slug": "srengat-fun-run-2027",
       "title": "Srengat Fun Run",
-      "date": "2027-01-30",
+      "date": "2027-01-31",
       "held_at": "Minggu, 31 Januari 2027",
       "is_past": false,
       "venue": "Stadion Aryo Srengat",
@@ -5036,7 +5036,7 @@
       "id": 4674,
       "slug": "tanjungpinang-fun-run-2027",
       "title": "Tanjungpinang Fun Run",
-      "date": "2027-01-30",
+      "date": "2027-01-31",
       "held_at": "Minggu, 31 Januari 2027",
       "is_past": false,
       "venue": "Tugu Sirih Emas",
@@ -5057,7 +5057,7 @@
       "id": 4706,
       "slug": "fitbar-ambalat-trail-run-vol-2-2027",
       "title": "Fitbar Ambalat Trail Run Vol. 2",
-      "date": "2027-02-06",
+      "date": "2027-02-07",
       "held_at": "Minggu, 07 Februari 2027",
       "is_past": false,
       "venue": "Vila Ambalat 119",
@@ -5077,7 +5077,7 @@
       "id": 4660,
       "slug": "fun-run-zbb-martapura-2027",
       "title": "Fun Run ZBB Martapura",
-      "date": "2027-02-06",
+      "date": "2027-02-07",
       "held_at": "Minggu, 07 Februari 2027",
       "is_past": false,
       "venue": "TBA",
@@ -5099,7 +5099,7 @@
       "id": 4682,
       "slug": "malang-run-fest-2027",
       "title": "Malang Run Fest",
-      "date": "2027-02-06",
+      "date": "2027-02-07",
       "held_at": "Minggu, 07 Februari 2027",
       "is_past": false,
       "venue": "Taman Krida Budaya Jawa Timur",
@@ -5119,7 +5119,7 @@
       "id": 3871,
       "slug": "sanur-international-half-marathon-2027",
       "title": "Sanur International Half Marathon",
-      "date": "2027-02-06",
+      "date": "2027-02-07",
       "held_at": "Minggu, 07 Februari 2027",
       "is_past": false,
       "venue": "Sanur Beach",
@@ -5141,7 +5141,7 @@
       "id": 4657,
       "slug": "solo-imlek-run-2027",
       "title": "Solo Imlek Run",
-      "date": "2027-02-06",
+      "date": "2027-02-07",
       "held_at": "Minggu, 07 Februari 2027",
       "is_past": false,
       "venue": "Balaikota Surakarta",
@@ -5163,7 +5163,7 @@
       "id": 4582,
       "slug": "musi-run-2027",
       "title": "Sumatera Ekspres Musi Run",
-      "date": "2027-02-06",
+      "date": "2027-02-07",
       "held_at": "Minggu, 07 Februari 2027",
       "is_past": false,
       "venue": "Jakabaring Sport City",
@@ -5185,7 +5185,7 @@
       "id": 4687,
       "slug": "borwita-charity-run-2027",
       "title": "Borwita Charity Run",
-      "date": "2027-03-20",
+      "date": "2027-03-21",
       "held_at": "Minggu, 21 Maret 2027",
       "is_past": false,
       "venue": "Ciputra University, Citraland",
@@ -5208,7 +5208,7 @@
       "id": 4516,
       "slug": "jakarta-vibes-run-2027",
       "title": "Jakarta Vibes Run",
-      "date": "2027-03-20",
+      "date": "2027-03-21",
       "held_at": "Minggu, 21 Maret 2027",
       "is_past": false,
       "venue": "Allianz Eco Park",
@@ -5229,7 +5229,7 @@
       "id": 4507,
       "slug": "party-run-fest-blitar-2027",
       "title": "Party Run Fest Blitar",
-      "date": "2027-03-27",
+      "date": "2027-03-28",
       "held_at": "Minggu, 28 Maret 2027 · 06:00",
       "is_past": false,
       "venue": "TBA",
