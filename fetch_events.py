@@ -52,8 +52,10 @@ MONTHS_AHEAD = 4
 REQUEST_DELAY_SEC = 1.5
 
 
-def fetch_month(year: int, month: int) -> list[dict]:
-    url = f"{BASE}/{year}/{month}"
+def fetch_page(year: int, month: int, page: int) -> dict:
+    """Ambil 1 halaman (Laravel pagination, ?page=N) dari bulan tertentu.
+    Return dict kosong {} kalau gagal/struktur tidak ketemu."""
+    url = f"{BASE}/{year}/{month}" + (f"?page={page}" if page > 1 else "")
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     with urllib.request.urlopen(req, timeout=30) as resp:
         html = resp.read().decode("utf-8", errors="replace")
@@ -61,22 +63,36 @@ def fetch_month(year: int, month: int) -> list[dict]:
     m = INERTIA_SCRIPT_RE.search(html)
     if not m:
         print(f"  [!] Tidak ketemu blok data di {url} (struktur situs mungkin berubah)", file=sys.stderr)
-        return []
+        return {}
 
-    raw = m.group(1)
-    # Isi tag di-escape HTML entity oleh browser biasanya tidak perlu unescape
-    # karena ini json mentah dari server, tapi jaga-jaga untuk &amp; dsb.
-    raw = raw.replace("&amp;", "&")
+    raw = m.group(1).replace("&amp;", "&")
     try:
         payload = json.loads(raw)
     except json.JSONDecodeError as e:
         print(f"  [!] Gagal parse JSON di {url}: {e}", file=sys.stderr)
-        return []
+        return {}
 
-    schedules = (
-        payload.get("props", {}).get("schedules", {}).get("data", [])
-    )
-    return schedules
+    return payload.get("props", {}).get("schedules", {}) or {}
+
+
+def fetch_month(year: int, month: int) -> list[dict]:
+    """Ambil SEMUA event bulan ini, menelusuri semua halaman (pagination) --
+    halaman bulan di schedules.run bisa berisi ratusan event (150+), dan
+    1 request HTTP cuma dapat 1 halaman (biasanya ~30-50 event/halaman).
+    Melewatkan ini bikin sebagian besar tanggal di bulan itu hilang."""
+    all_data: list[dict] = []
+    page = 1
+    while True:
+        sched = fetch_page(year, month, page)
+        data = sched.get("data") or []
+        all_data.extend(data)
+        last_page = sched.get("last_page") or page
+        current_page = sched.get("current_page") or page
+        if not data or current_page >= last_page:
+            break
+        page += 1
+        time.sleep(REQUEST_DELAY_SEC)
+    return all_data
 
 
 def normalize(ev: dict) -> dict | None:
