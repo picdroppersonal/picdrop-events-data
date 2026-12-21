@@ -1,8 +1,8 @@
 {
   "source": "schedules.run",
   "source_url": "https://schedules.run",
-  "generated_at": "2026-12-20T09:30:23.729852+00:00",
-  "count": 243,
+  "generated_at": "2026-12-21T10:46:21.071524+00:00",
+  "count": 246,
   "events": [
     {
       "id": 4591,
@@ -2855,7 +2855,7 @@
       "title": "ENFORUN",
       "date": "2026-12-21",
       "held_at": "Senin, 21 Desember 2026",
-      "is_past": false,
+      "is_past": true,
       "venue": "Gelanggang Inovasi dan Kreativitas UGM (GIK UGM)",
       "city": "Kabupaten Sleman",
       "province": "Daerah Istimewa Yogyakarta",
@@ -3039,6 +3039,28 @@
       "badge": "unverified",
       "registration_url": "https://festival365immg.netlify.app/daftar-trace/",
       "schedules_run_url": "https://schedules.run/event/wirokerten-trace-fun-trail-run-2026"
+    },
+    {
+      "id": 4743,
+      "slug": "cfd-pandeyan-fun-run-2026",
+      "title": "CFD Pandeyan Fun Run",
+      "date": "2026-12-27",
+      "held_at": "Minggu, 27 Desember 2026 · 06:00",
+      "is_past": false,
+      "venue": "Balai Desa Pandeyan",
+      "city": "Kabupaten Boyolali",
+      "province": "Jawa Tengah",
+      "categories": [
+        "3K"
+      ],
+      "types": [
+        "Fun Run",
+        "Road Run",
+        "Race"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://docs.google.com/forms/d/1Jrf9eCcJqtbN2Ku8_t4c-fI2vzggaMrK6-97aoUuAYc/edit",
+      "schedules_run_url": "https://schedules.run/event/cfd-pandeyan-fun-run-2026"
     },
     {
       "id": 4461,
@@ -3772,6 +3794,28 @@
       "badge": "verified",
       "registration_url": "https://ykc10k.run",
       "schedules_run_url": "https://schedules.run/event/yogyakarta-city-10k-race-2027"
+    },
+    {
+      "id": 4740,
+      "slug": "movinc-10k-virtual-fun-run-2027",
+      "title": "Mövinc 10K Virtual Fun Run",
+      "date": "2027-01-11",
+      "held_at": "Senin, 11 Januari 2027",
+      "is_past": false,
+      "venue": "TBA",
+      "city": null,
+      "province": null,
+      "categories": [
+        "10K"
+      ],
+      "types": [
+        "Virtual Run",
+        "Fun Run",
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://bit.ly/MVFR2027",
+      "schedules_run_url": "https://schedules.run/event/movinc-10k-virtual-fun-run-2027"
     },
     {
       "id": 3490,
@@ -4705,6 +4749,27 @@
       "badge": "unverified",
       "registration_url": "https://depokrunfest.id",
       "schedules_run_url": "https://schedules.run/event/depok-run-fest-2027"
+    },
+    {
+      "id": 4741,
+      "slug": "dugderun-running-and-people-festival-2027",
+      "title": "Dugderun Running and People Festival",
+      "date": "2027-01-31",
+      "held_at": "Minggu, 31 Januari 2027",
+      "is_past": false,
+      "venue": "TBA",
+      "city": "Kota Semarang",
+      "province": "Jawa Tengah",
+      "categories": [
+        "5K",
+        "10K"
+      ],
+      "types": [
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": null,
+      "schedules_run_url": "https://schedules.run/event/dugderun-running-and-people-festival-2027"
     },
     {
       "id": 4735,
