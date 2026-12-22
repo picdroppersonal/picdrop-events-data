@@ -1,8 +1,8 @@
 {
   "source": "schedules.run",
   "source_url": "https://schedules.run",
-  "generated_at": "2026-12-21T10:46:21.071524+00:00",
-  "count": 246,
+  "generated_at": "2026-12-22T10:24:14.003579+00:00",
+  "count": 256,
   "events": [
     {
       "id": 4591,
@@ -3866,6 +3866,27 @@
       "schedules_run_url": "https://schedules.run/event/ciletuh-geopark-run-2027"
     },
     {
+      "id": 4750,
+      "slug": "dentrifest-2027",
+      "title": "DENTRIFEST",
+      "date": "2027-01-17",
+      "held_at": "Minggu, 17 Januari 2027",
+      "is_past": false,
+      "venue": "Universitas Indonesia",
+      "city": "Kota Depok",
+      "province": "Jawa Barat",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Fun Run",
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://run.kppikfgkgui.com",
+      "schedules_run_url": "https://schedules.run/event/dentrifest-2027"
+    },
+    {
       "id": 4619,
       "slug": "deepublish-fun-run-2027",
       "title": "Deepublish Fun Run",
@@ -4066,6 +4087,28 @@
       "schedules_run_url": "https://schedules.run/event/lintas-sentul-2027"
     },
     {
+      "id": 4752,
+      "slug": "riung-fun-run-2027",
+      "title": "Riung Fun Run",
+      "date": "2027-01-17",
+      "held_at": "Minggu, 17 Januari 2027",
+      "is_past": false,
+      "venue": "Pasar Lama Gorang Gareng",
+      "city": "Kabupaten Magetan",
+      "province": "Jawa Timur",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Fun Run",
+        "Road Run",
+        "Race"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://gelar.in/event/rfr/",
+      "schedules_run_url": "https://schedules.run/event/riung-fun-run-2027"
+    },
+    {
       "id": 4656,
       "slug": "smanda-expo-and-competition-5k-fun-run-2027",
       "title": "SMANDA Expo and Competition 5K Fun Run",
@@ -4216,6 +4259,27 @@
       "schedules_run_url": "https://schedules.run/event/elbe-run-2027"
     },
     {
+      "id": 4745,
+      "slug": "al-azhar-fun-run-cilacap-2027",
+      "title": "Al Azhar Fun Run",
+      "date": "2027-01-23",
+      "held_at": "Sabtu, 23 Januari 2027",
+      "is_past": false,
+      "venue": "Al Azhar Cilacap",
+      "city": "Kabupaten Cilacap",
+      "province": "Jawa Tengah",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Fun Run",
+        "Road Run"
+      ],
+      "badge": "verified",
+      "registration_url": "https://alazharfunrun.promokna.online",
+      "schedules_run_url": "https://schedules.run/event/al-azhar-fun-run-cilacap-2027"
+    },
+    {
       "id": 4693,
       "slug": "chernival-unity-run-2027",
       "title": "Chernival Unity Run",
@@ -4235,6 +4299,27 @@
       "badge": "unverified",
       "registration_url": "https://artatix.co.id/event/chernival_unity_run_2027",
       "schedules_run_url": "https://schedules.run/event/chernival-unity-run-2027"
+    },
+    {
+      "id": 4749,
+      "slug": "djakal-cross-country-2027",
+      "title": "Djakal Cross Country",
+      "date": "2027-01-23",
+      "held_at": "Sabtu, 23 Januari 2027",
+      "is_past": false,
+      "venue": "Taman Genilangit",
+      "city": "Kabupaten Magetan",
+      "province": "Jawa Timur",
+      "categories": [
+        "6.96K"
+      ],
+      "types": [
+        "Fun Run",
+        "Trail Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://docs.google.com/forms/d/e/1FAIpQLSdcaDwY8B0itQWukH1kaWVNbbVpzxFFATKKdp49YXVjwys8Vg/viewform",
+      "schedules_run_url": "https://schedules.run/event/djakal-cross-country-2027"
     },
     {
       "id": 4588,
@@ -4668,6 +4753,47 @@
       "schedules_run_url": "https://schedules.run/event/ybb-6k-fun-run-2027"
     },
     {
+      "id": 4747,
+      "slug": "amj-fun-run-2027",
+      "title": "AMJ Fun Run",
+      "date": "2027-01-31",
+      "held_at": "Minggu, 31 Januari 2027",
+      "is_past": false,
+      "venue": "Polresta Kota Bengkulu",
+      "city": "Kota Bengkulu",
+      "province": "Bengkulu",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Fun Run",
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://docs.google.com/forms/d/e/1FAIpQLSdPpHu6D7FyemMiCpyzQ0_OK0hhOwypUT7PTYAEzFINhxg4HQ/viewform",
+      "schedules_run_url": "https://schedules.run/event/amj-fun-run-2027"
+    },
+    {
+      "id": 4744,
+      "slug": "apoteker-run-2027",
+      "title": "Apoteker Run",
+      "date": "2027-01-31",
+      "held_at": "Minggu, 31 Januari 2027",
+      "is_past": false,
+      "venue": "TBA",
+      "city": "Kabupaten Banjarnegara",
+      "province": "Jawa Tengah",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": null,
+      "schedules_run_url": "https://schedules.run/event/apoteker-run-2027"
+    },
+    {
       "id": 4603,
       "slug": "brotoseno-run-2027",
       "title": "Brotoseno Run",
@@ -5010,6 +5136,28 @@
       "schedules_run_url": "https://schedules.run/event/musi-bhayangkara-run-2027"
     },
     {
+      "id": 4753,
+      "slug": "pdgi-run-sumbawa-2027",
+      "title": "PDGI Run HUT ke-77",
+      "date": "2027-01-31",
+      "held_at": "Minggu, 31 Januari 2027",
+      "is_past": false,
+      "venue": "TBA",
+      "city": "Kabupaten Sumbawa",
+      "province": "Nusa Tenggara Barat",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Fun Run",
+        "Road Run",
+        "Race"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://is.gd/FunRunPDGI2027",
+      "schedules_run_url": "https://schedules.run/event/pdgi-run-sumbawa-2027"
+    },
+    {
       "id": 3314,
       "slug": "pontianak-city-run-2027",
       "title": "Pontianak City Run",
@@ -5073,6 +5221,47 @@
       "badge": "verified",
       "registration_url": "https://www.sinciarun.com",
       "schedules_run_url": "https://schedules.run/event/sincia-run-2027"
+    },
+    {
+      "id": 4746,
+      "slug": "slow-jogging-family-gathering-2027",
+      "title": "Slow Jogging Family Gathering",
+      "date": "2027-01-31",
+      "held_at": "Minggu, 31 Januari 2027",
+      "is_past": false,
+      "venue": "Pascasarjana Tahir Foundation UGM",
+      "city": "Kabupaten Sleman",
+      "province": "Daerah Istimewa Yogyakarta",
+      "categories": [
+        "2.5K"
+      ],
+      "types": [
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://ugm.id/panduanFGFKKMK",
+      "schedules_run_url": "https://schedules.run/event/slow-jogging-family-gathering-2027"
+    },
+    {
+      "id": 4748,
+      "slug": "smartfren-fun-run-tabanan-2027",
+      "title": "Smartfren Fun Run",
+      "date": "2027-01-31",
+      "held_at": "Minggu, 31 Januari 2027",
+      "is_past": false,
+      "venue": "Taman Bung Karno",
+      "city": "Kabupaten Tabanan",
+      "province": "Bali",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Fun Run",
+        "Road Run"
+      ],
+      "badge": "verified",
+      "registration_url": "https://goers.co/smartfrenfunruntabanan",
+      "schedules_run_url": "https://schedules.run/event/smartfren-fun-run-tabanan-2027"
     },
     {
       "id": 4604,
@@ -5245,6 +5434,29 @@
       "badge": "verified",
       "registration_url": "https://sumeksmusirun.com",
       "schedules_run_url": "https://schedules.run/event/musi-run-2027"
+    },
+    {
+      "id": 4751,
+      "slug": "papua-peace-marathon-2027",
+      "title": "Papua Peace Marathon",
+      "date": "2027-03-20",
+      "held_at": "Sabtu, 20 Maret 2027",
+      "is_past": false,
+      "venue": "TBA",
+      "city": "Kota Jayapura",
+      "province": "Papua",
+      "categories": [
+        "5K",
+        "10K",
+        "21K",
+        "42K"
+      ],
+      "types": [
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://bit.ly/EarlyBirdPPM",
+      "schedules_run_url": "https://schedules.run/event/papua-peace-marathon-2027"
     },
     {
       "id": 4687,
