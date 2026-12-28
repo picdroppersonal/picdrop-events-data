@@ -1,8 +1,8 @@
 {
   "source": "schedules.run",
   "source_url": "https://schedules.run",
-  "generated_at": "2026-12-27T10:26:38.585639+00:00",
-  "count": 256,
+  "generated_at": "2026-12-28T11:43:55.110486+00:00",
+  "count": 267,
   "events": [
     {
       "id": 4591,
@@ -3413,6 +3413,29 @@
       "schedules_run_url": "https://schedules.run/event/new-year-fun-run-balikpapan-2027"
     },
     {
+      "id": 4769,
+      "slug": "pogung-islamic-fair-fun-walk-fun-run-2027",
+      "title": "Pogung Islamic Fair Fun Walk & Fun Run",
+      "date": "2027-01-03",
+      "held_at": "Minggu, 03 Januari 2027",
+      "is_past": false,
+      "venue": "TBA",
+      "city": null,
+      "province": null,
+      "categories": [
+        "2K",
+        "5K"
+      ],
+      "types": [
+        "Fun Walk",
+        "Fun Run",
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": null,
+      "schedules_run_url": "https://schedules.run/event/pogung-islamic-fair-fun-walk-fun-run-2027"
+    },
+    {
       "id": 4543,
       "slug": "sanggorun-forest-edition-2027",
       "title": "Sanggorun Forest Edition",
@@ -3626,6 +3649,27 @@
       "badge": "unverified",
       "registration_url": "https://docs.google.com/forms/d/e/1FAIpQLSeLHcd8Qagz2twn_y-oYdLIDIbdeSjysFrTorfqyV_IiFTmyA/viewform",
       "schedules_run_url": "https://schedules.run/event/new-year-fun-run-2027"
+    },
+    {
+      "id": 4763,
+      "slug": "probolinggo-trail-run-sae-2027",
+      "title": "Probolinggo Trail Run SAE",
+      "date": "2027-01-10",
+      "held_at": "Minggu, 10 Januari 2027",
+      "is_past": false,
+      "venue": "Basecamp Pekalen Rafting",
+      "city": "Kabupaten Probolinggo",
+      "province": "Jawa Timur",
+      "categories": [
+        "11K"
+      ],
+      "types": [
+        "Trail Run",
+        "Race"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://form.svhrt.com/6af1a10bcc50420ac10d1e53",
+      "schedules_run_url": "https://schedules.run/event/probolinggo-trail-run-sae-2027"
     },
     {
       "id": 4733,
@@ -4452,6 +4496,30 @@
       "schedules_run_url": "https://schedules.run/event/industrial-run-fest-2027"
     },
     {
+      "id": 4765,
+      "slug": "jamrun-2027",
+      "title": "JAMRUN",
+      "date": "2027-01-24",
+      "held_at": "Minggu, 24 Januari 2027",
+      "is_past": false,
+      "venue": "Kantor Gubernur Jawa Tengah",
+      "city": "Kota Semarang",
+      "province": "Jawa Tengah",
+      "categories": [
+        "5K",
+        "10K"
+      ],
+      "types": [
+        "Road Run",
+        "Fun Run",
+        "Race",
+        "Charity Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://getix.co/e/jamrun-2027",
+      "schedules_run_url": "https://schedules.run/event/jamrun-2027"
+    },
+    {
       "id": 4622,
       "slug": "luwes-fun-run-boyolali-2027",
       "title": "Luwes Fun Run",
@@ -4514,6 +4582,69 @@
       "badge": "unverified",
       "registration_url": "https://sobatmaju.majuhardware.id",
       "schedules_run_url": "https://schedules.run/event/maju-run-2027"
+    },
+    {
+      "id": 4771,
+      "slug": "own-the-way-run-2027",
+      "title": "Own the Way Run",
+      "date": "2027-01-24",
+      "held_at": "Minggu, 24 Januari 2027",
+      "is_past": false,
+      "venue": "Tomoro Coffee Anggrek",
+      "city": "Kabupaten Blitar",
+      "province": "Jawa Timur",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://gelar.in/event/kxl/",
+      "schedules_run_url": "https://schedules.run/event/own-the-way-run-2027"
+    },
+    {
+      "id": 4758,
+      "slug": "party-run-jakarta-2027",
+      "title": "Party Run Jakarta",
+      "date": "2027-01-24",
+      "held_at": "Minggu, 24 Januari 2027 · 06:00",
+      "is_past": false,
+      "venue": "Ancol",
+      "city": "Kota Jakarta Utara",
+      "province": "DKI Jakarta",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://colorrunparty.id/event/jakarta",
+      "schedules_run_url": "https://schedules.run/event/party-run-jakarta-2027"
+    },
+    {
+      "id": 4761,
+      "slug": "purwakarta-berlari-2027",
+      "title": "Purwakarta Berlari",
+      "date": "2027-01-24",
+      "held_at": "Minggu, 24 Januari 2027",
+      "is_past": false,
+      "venue": "Taman Pasanggrahan Padjadjaran",
+      "city": "Kabupaten Purwakarta",
+      "province": "Jawa Barat",
+      "categories": [
+        "2K",
+        "5K",
+        "10K"
+      ],
+      "types": [
+        "Race",
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://purwakartaberlari.claviakoffieenchillen.id/",
+      "schedules_run_url": "https://schedules.run/event/purwakarta-berlari-2027"
     },
     {
       "id": 4519,
@@ -4683,6 +4814,27 @@
       "schedules_run_url": "https://schedules.run/event/highland-soul-run-2027"
     },
     {
+      "id": 4770,
+      "slug": "justicia-fun-run-2027",
+      "title": "Justicia Fun Run",
+      "date": "2027-01-30",
+      "held_at": "Sabtu, 30 Januari 2027",
+      "is_past": false,
+      "venue": "Fakultas Hukum UGM",
+      "city": "Kabupaten Sleman",
+      "province": "Daerah Istimewa Yogyakarta",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Fun Run",
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://justiciafun.run",
+      "schedules_run_url": "https://schedules.run/event/justicia-fun-run-2027"
+    },
+    {
       "id": 4661,
       "slug": "run-for-ramadhan-2027",
       "title": "Run for Ramadhan",
@@ -4792,6 +4944,27 @@
       "badge": "unverified",
       "registration_url": null,
       "schedules_run_url": "https://schedules.run/event/apoteker-run-2027"
+    },
+    {
+      "id": 4756,
+      "slug": "bangor-run-malang-2027",
+      "title": "Bangor Run Malang",
+      "date": "2027-01-31",
+      "held_at": "Minggu, 31 Januari 2027",
+      "is_past": false,
+      "venue": "Lapangan Rampal",
+      "city": "Kabupaten Malang",
+      "province": "Jawa Timur",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Fun Run",
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://www.bangorrun.burgerbangorindonesia.com",
+      "schedules_run_url": "https://schedules.run/event/bangor-run-malang-2027"
     },
     {
       "id": 4603,
@@ -5072,6 +5245,27 @@
       "schedules_run_url": "https://schedules.run/event/jogja-speed-ekiden-2027"
     },
     {
+      "id": 4757,
+      "slug": "kaltim-post-tring-run-2027",
+      "title": "Kaltim Post Tring Run",
+      "date": "2027-01-31",
+      "held_at": "Minggu, 31 Januari 2027",
+      "is_past": false,
+      "venue": "Grand City Balikpapan",
+      "city": "Kota Balikpapan",
+      "province": "Kalimantan Timur",
+      "categories": [
+        "7K"
+      ],
+      "types": [
+        "Race",
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://forms.gle/BkpXVuxdgrxa9KMPA",
+      "schedules_run_url": "https://schedules.run/event/kaltim-post-tring-run-2027"
+    },
+    {
       "id": 4734,
       "slug": "kavetaria-fun-run-2027",
       "title": "Kavetaria Fun Run",
@@ -5308,6 +5502,26 @@
       "schedules_run_url": "https://schedules.run/event/tanjungpinang-fun-run-2027"
     },
     {
+      "id": 4754,
+      "slug": "glow-color-night-run-bojonegoro-2027",
+      "title": "Glow Color Night Run Bojonegoro",
+      "date": "2027-02-06",
+      "held_at": "Sabtu, 06 Februari 2027",
+      "is_past": false,
+      "venue": "TBA",
+      "city": null,
+      "province": null,
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://forms.gle/X6H5iCAhvNaTAv9R6",
+      "schedules_run_url": "https://schedules.run/event/glow-color-night-run-bojonegoro-2027"
+    },
+    {
       "id": 4706,
       "slug": "fitbar-ambalat-trail-run-vol-2-2027",
       "title": "Fitbar Ambalat Trail Run Vol. 2",
@@ -5434,6 +5648,28 @@
       "badge": "verified",
       "registration_url": "https://sumeksmusirun.com",
       "schedules_run_url": "https://schedules.run/event/musi-run-2027"
+    },
+    {
+      "id": 4766,
+      "slug": "tsm-charity-run-2027",
+      "title": "TSM Charity Run",
+      "date": "2027-02-07",
+      "held_at": "Minggu, 07 Februari 2027",
+      "is_past": false,
+      "venue": "Berbagi Ruang & Kopi",
+      "city": "Kota Denpasar",
+      "province": "Bali",
+      "categories": [
+        "5K"
+      ],
+      "types": [
+        "Charity Run",
+        "Fun Run",
+        "Road Run"
+      ],
+      "badge": "unverified",
+      "registration_url": "https://docs.google.com/forms/d/e/1FAIpQLSdRtQgktQF0kI2wtloJKzJSVMSRbI7unZcY2mtzqqeie7vQOQ/viewform?usp=header",
+      "schedules_run_url": "https://schedules.run/event/tsm-charity-run-2027"
     },
     {
       "id": 4751,
