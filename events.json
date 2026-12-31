@@ -1,7 +1,7 @@
 {
   "source": "schedules.run",
   "source_url": "https://schedules.run",
-  "generated_at": "2026-12-30T10:52:50.047005+00:00",
+  "generated_at": "2026-12-31T11:10:23.459670+00:00",
   "count": 267,
   "events": [
     {
@@ -3420,8 +3420,8 @@
       "held_at": "Minggu, 03 Januari 2027",
       "is_past": false,
       "venue": "TBA",
-      "city": null,
-      "province": null,
+      "city": "Kabupaten Sleman",
+      "province": "Daerah Istimewa Yogyakarta",
       "categories": [
         "2K",
         "5K"
